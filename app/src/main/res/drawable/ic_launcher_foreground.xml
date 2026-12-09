@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Minimal Centered Dumbbell Logo in Olive Green + Crisp White -->
+    <!-- Center Grip Bar -->
+    <path
+        android:fillColor="#F2F2F4"
+        android:pathData="M37,51 L71,51 L71,57 L37,57 Z" />
+    <!-- Left Outer Plate -->
+    <path
+        android:fillColor="#7C8F4B"
+        android:pathData="M24,42 C24,40.3 25.3,39 27,39 L30,39 C31.7,39 33,40.3 33,42 L33,66 C33,67.7 31.7,69 30,69 L27,69 C25.3,69 24,67.7 24,66 Z" />
+    <!-- Left Inner Plate -->
+    <path
+        android:fillColor="#F2F2F4"
+        android:pathData="M34,37 C34,35.3 35.3,34 37,34 L41,34 C42.7,34 44,35.3 44,37 L44,71 C44,72.7 42.7,74 41,74 L37,74 C35.3,74 34,72.7 34,71 Z" />
+    <!-- Right Inner Plate -->
+    <path
+        android:fillColor="#F2F2F4"
+        android:pathData="M64,37 C64,35.3 65.3,34 67,34 L71,34 C72.7,34 74,35.3 74,37 L74,71 C74,72.7 72.7,74 71,74 L67,74 C65.3,74 64,72.7 64,71 Z" />
+    <!-- Right Outer Plate -->
+    <path
+        android:fillColor="#7C8F4B"
+        android:pathData="M75,42 C75,40.3 76.3,39 78,39 L81,39 C82.7,39 84,40.3 84,42 L84,66 C84,67.7 82.7,69 81,69 L78,69 C76.3,69 75,67.7 75,66 Z" />
+    <!-- Left End Cap -->
+    <path
+        android:fillColor="#4E8EE9"
+        android:pathData="M19,49 C19,47.9 19.9,47 21,47 L23,47 L23,61 L21,61 C19.9,61 19,60.1 19,59 Z" />
+    <!-- Right End Cap -->
+    <path
+        android:fillColor="#4E8EE9"
+        android:pathData="M85,47 L87,47 C88.1,47 89,47.9 89,49 L89,59 C89,60.1 88.1,61 87,61 L85,61 Z" />
+</vector>

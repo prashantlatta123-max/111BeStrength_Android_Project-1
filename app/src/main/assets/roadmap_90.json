@@ -1,0 +1,2582 @@
+{
+  "meta": {
+    "appName": "Be Strength",
+    "startDate": "2026-12-09",
+    "totalDays": 90,
+    "heightCm": 168,
+    "defaultStartWeightKg": 78.0,
+    "targetWeightMinKg": 68.0,
+    "targetWeightMaxKg": 70.0,
+    "lipidBaselineLdl": 142,
+    "lipidTargetLdl": 100,
+    "lipidBaselineTotal": 210,
+    "lipidTargetTotal": 200,
+    "months": [
+      {
+        "month": 1,
+        "title": "महीना 1: मेटाबॉलिज्म व नींद सेट करना",
+        "target": "78 kg → 74.5 kg",
+        "kcal": "1750–1800",
+        "protein": "95–100g"
+      },
+      {
+        "month": 2,
+        "title": "महीना 2: फैट बर्निंग व LDL घटाना",
+        "target": "74.5 kg → 71.5 kg",
+        "kcal": "1680–1700",
+        "protein": "100–105g"
+      },
+      {
+        "month": 3,
+        "title": "महीना 3: मसल टोनिंग व फाइनल टारगेट",
+        "target": "71.5 kg → 68–70 kg",
+        "kcal": "1650–1680",
+        "protein": "105–110g"
+      }
+    ]
+  },
+  "dailySlots": [
+    {
+      "id": "wake",
+      "startHour": 5,
+      "startMin": 15,
+      "endHour": 5,
+      "endMin": 39,
+      "timeLabel": "05:15 AM",
+      "title": "जागना और हाइड्रेशन",
+      "detail": "1 गिलास गुनगुना पानी + 5 भीगे बादाम + 2 अखरोट",
+      "xp": 15,
+      "accent": "RED"
+    },
+    {
+      "id": "workout",
+      "startHour": 5,
+      "startMin": 40,
+      "endHour": 6,
+      "endMin": 44,
+      "timeLabel": "05:40 AM",
+      "title": "मॉर्निंग वर्कआउट",
+      "detail": "आज का शेड्यूल वर्कआउट (वॉइस कोच के साथ)",
+      "xp": 25,
+      "accent": "BLUE"
+    },
+    {
+      "id": "breakfast",
+      "startHour": 6,
+      "startMin": 45,
+      "endHour": 7,
+      "endMin": 29,
+      "timeLabel": "06:45 AM",
+      "title": "हाई-प्रोटीन नाश्ता",
+      "detail": "प्रोटीन + सॉल्युबल फाइबर (ओट्स/दलिया + 1 tsp अलसी)",
+      "xp": 10,
+      "accent": "OLIVE"
+    },
+    {
+      "id": "shift1",
+      "startHour": 7,
+      "startMin": 30,
+      "endHour": 12,
+      "endMin": 59,
+      "timeLabel": "07:30 AM",
+      "title": "शिफ्ट 1 हाइड्रेशन",
+      "detail": "हर 1 घंटे में पानी पिएं (1.2–1.5L सुबह पूरा करें)",
+      "xp": 5,
+      "accent": "BLUE"
+    },
+    {
+      "id": "lunch",
+      "startHour": 13,
+      "startMin": 0,
+      "endHour": 15,
+      "endMin": 59,
+      "timeLabel": "01:00 PM",
+      "title": "दोपहर का खाना (Lunch)",
+      "detail": "2 मल्टीग्रेन रोटी (बिना घी) + दाल/सोया/पनीर + सलाद + छाछ",
+      "xp": 10,
+      "accent": "OLIVE"
+    },
+    {
+      "id": "chai_lock",
+      "startHour": 16,
+      "startMin": 0,
+      "endHour": 19,
+      "endMin": 59,
+      "timeLabel": "04:00 PM",
+      "title": "चाय/कॉफी लॉक",
+      "detail": "4 PM के बाद चाय/कॉफी बिल्कुल बंद — सिर्फ भुने चने/मखाने",
+      "xp": 10,
+      "accent": "RED"
+    },
+    {
+      "id": "dinner",
+      "startHour": 20,
+      "startMin": 0,
+      "endHour": 21,
+      "endMin": 29,
+      "timeLabel": "08:00 PM",
+      "title": "रात का खाना व पानी कंट्रोल",
+      "detail": "हल्का हाई-प्रोटीन डिनर; 8 PM के बाद पानी कम कर दें",
+      "xp": 10,
+      "accent": "OLIVE"
+    },
+    {
+      "id": "detox",
+      "startHour": 21,
+      "startMin": 30,
+      "endHour": 23,
+      "endMin": 59,
+      "timeLabel": "09:30 PM",
+      "title": "डिजिटल डिटॉक्स व गहरी नींद",
+      "detail": "फोन दूर रखें, हाथ-पैर धोएं, 10:30 PM तक सो जाएं",
+      "xp": 15,
+      "accent": "BLUE"
+    }
+  ],
+  "days": [
+    {
+      "day": 1,
+      "date": "2026-12-09",
+      "weekday": "बुधवार",
+      "month": 1,
+      "kcalTarget": 1750,
+      "proteinTargetG": 100,
+      "workout": {
+        "title": "35 min तेज वॉक + हल्की जॉगिंग (Zone 2)",
+        "timerType": "STEADY",
+        "durationSec": 2100,
+        "warmupSec": 0,
+        "runSec": 0,
+        "walkSec": 0,
+        "roundsOrPlankSec": 0,
+        "exercises": []
+      },
+      "meals": {
+        "breakfast": "4 Egg Whites + 1 Whole Egg + Oats + अलसी",
+        "lunch": "2 रोटी (बिना घी) + दाल + सलाद + छाछ",
+        "dinner": "1 रोटी + पनीर/अंडा भुर्जी"
+      },
+      "sleepRule": "4 PM बाद चाय बंद, 9:30 PM फोन बंद, 10:30 PM गहरी नींद।",
+      "isSundayCheckIn": false,
+      "isMilestone": false
+    },
+    {
+      "day": 2,
+      "date": "2026-12-10",
+      "weekday": "गुरुवार",
+      "month": 1,
+      "kcalTarget": 1750,
+      "proteinTargetG": 100,
+      "workout": {
+        "title": "बॉडीवेट स्ट्रेंथ + कोर: Lunges, Glute Bridge, Mountain Climbers",
+        "timerType": "STRENGTH",
+        "durationSec": 1500,
+        "warmupSec": 0,
+        "runSec": 0,
+        "walkSec": 0,
+        "roundsOrPlankSec": 30,
+        "exercises": [
+          "Lunges — 3 x 12 each leg",
+          "Glute Bridge — 3 x 15",
+          "Mountain Climbers — 3 x 30 sec"
+        ]
+      },
+      "meals": {
+        "breakfast": "1 Scoop Protein + दलिया + 1 tsp अलसी",
+        "lunch": "2 रोटी (बिना घी) + सोया चंक्स + दही",
+        "dinner": "1 कटोरी मूंग दाल खिचड़ी + 3 Egg Whites"
+      },
+      "sleepRule": "4 PM बाद चाय बंद, 9:30 PM फोन बंद, 10:30 PM गहरी नींद।",
+      "isSundayCheckIn": false,
+      "isMilestone": false
+    },
+    {
+      "day": 3,
+      "date": "2026-12-11",
+      "weekday": "शुक्रवार",
+      "month": 1,
+      "kcalTarget": 1750,
+      "proteinTargetG": 100,
+      "workout": {
+        "title": "30 min आसान रनिंग (बिना रुके धीमी गति)",
+        "timerType": "STEADY",
+        "durationSec": 1800,
+        "warmupSec": 0,
+        "runSec": 0,
+        "walkSec": 0,
+        "roundsOrPlankSec": 0,
+        "exercises": []
+      },
+      "meals": {
+        "breakfast": "4 Egg Whites + 1 Whole Egg + 1 सेब + अलसी",
+        "lunch": "2 रोटी (बिना घी) + राजमा/चना + सलाद",
+        "dinner": "1 रोटी + हरी सब्जी + गाढ़ी दाल"
+      },
+      "sleepRule": "4 PM बाद चाय बंद, 9:30 PM फोन बंद, 10:30 PM गहरी नींद।",
+      "isSundayCheckIn": false,
+      "isMilestone": false
+    },
+    {
+      "day": 4,
+      "date": "2026-12-12",
+      "weekday": "शनिवार",
+      "month": 1,
+      "kcalTarget": 1750,
+      "proteinTargetG": 100,
+      "workout": {
+        "title": "एक्टिव रिकवरी: 30 min वॉक + पूरी बॉडी की स्ट्रेचिंग",
+        "timerType": "STEADY",
+        "durationSec": 1800,
+        "warmupSec": 0,
+        "runSec": 0,
+        "walkSec": 0,
+        "roundsOrPlankSec": 0,
+        "exercises": []
+      },
+      "meals": {
+        "breakfast": "1 Scoop Protein + Oats + बादाम/अखरोट",
+        "lunch": "2 रोटी (बिना घी) + दाल + पनीर भुर्जी",
+        "dinner": "1 कटोरी दलिया + 4 Egg Whites"
+      },
+      "sleepRule": "4 PM बाद चाय बंद, 9:30 PM फोन बंद, 10:30 PM गहरी नींद।",
+      "isSundayCheckIn": false,
+      "isMilestone": false
+    },
+    {
+      "day": 5,
+      "date": "2026-12-13",
+      "weekday": "रविवार",
+      "month": 1,
+      "kcalTarget": 1800,
+      "proteinTargetG": 95,
+      "workout": {
+        "title": "पूर्ण आराम (Rest) + सुबह खाली पेट वजन व कमर नाप चेक करें",
+        "timerType": "REST",
+        "durationSec": 0,
+        "warmupSec": 0,
+        "runSec": 0,
+        "walkSec": 0,
+        "roundsOrPlankSec": 0,
+        "exercises": []
+      },
+      "meals": {
+        "breakfast": "4 Egg Whites + 1 Whole Egg + पोहा (कम तेल)",
+        "lunch": "2 रोटी (बिना घी) + चना दाल + छाछ + सलाद",
+        "dinner": "संतुलित क्लीन डिनर: 1 रोटी + सोया सब्जी + सलाद (चीनी व तला हुआ शून्य)"
+      },
+      "sleepRule": "9:30 PM फोन बंद, 10:30 PM नींद + साप्ताहिक वजन व कमर नाप नोट करें।",
+      "isSundayCheckIn": true,
+      "isMilestone": false
+    },
+    {
+      "day": 6,
+      "date": "2026-12-14",
+      "weekday": "सोमवार",
+      "month": 1,
+      "kcalTarget": 1750,
+      "proteinTargetG": 100,
+      "workout": {
+        "title": "30 min आसान जॉगिंग + 10 min स्ट्रेचिंग",
+        "timerType": "STEADY",
+        "durationSec": 2400,
+        "warmupSec": 0,
+        "runSec": 0,
+        "walkSec": 0,
+        "roundsOrPlankSec": 0,
+        "exercises": []
+      },
+      "meals": {
+        "breakfast": "1 Scoop Protein + दलिया + 1 tsp अलसी",
+        "lunch": "2 रोटी (बिना घी) + मिक्स दाल + सलाद + छाछ",
+        "dinner": "1 कटोरी खिचड़ी + पनीर/अंडा भुर्जी"
+      },
+      "sleepRule": "4 PM बाद चाय बंद, 9:30 PM फोन बंद, 10:30 PM गहरी नींद।",
+      "isSundayCheckIn": false,
+      "isMilestone": false
+    },
+    {
+      "day": 7,
+      "date": "2026-12-15",
+      "weekday": "मंगलवार",
+      "month": 1,
+      "kcalTarget": 1750,
+      "proteinTargetG": 100,
+      "workout": {
+        "title": "बॉडीवेट स्ट्रेंथ: 3x10 Push-ups, 3x15 Squats, 3x30s Plank",
+        "timerType": "STRENGTH",
+        "durationSec": 1500,
+        "warmupSec": 0,
+        "runSec": 0,
+        "walkSec": 0,
+        "roundsOrPlankSec": 30,
+        "exercises": [
+          "Push-ups — 3 x 10",
+          "Squats — 3 x 15",
+          "Plank Hold — 3 x 30 sec"
+        ]
+      },
+      "meals": {
+        "breakfast": "4 Egg Whites + 1 Whole Egg + Oats + 1 tsp अलसी",
+        "lunch": "2 रोटी (बिना घी) + मूंग/अरहर दाल + हरी सब्जी + सलाद",
+        "dinner": "1 रोटी + 4 Egg Whites भुर्जी + सलाद"
+      },
+      "sleepRule": "4 PM बाद चाय बंद, 9:30 PM फोन बंद, 10:30 PM गहरी नींद।",
+      "isSundayCheckIn": false,
+      "isMilestone": false
+    },
+    {
+      "day": 8,
+      "date": "2026-12-16",
+      "weekday": "बुधवार",
+      "month": 1,
+      "kcalTarget": 1750,
+      "proteinTargetG": 100,
+      "workout": {
+        "title": "35 min तेज वॉक + हल्की जॉगिंग (Zone 2)",
+        "timerType": "STEADY",
+        "durationSec": 2100,
+        "warmupSec": 0,
+        "runSec": 0,
+        "walkSec": 0,
+        "roundsOrPlankSec": 0,
+        "exercises": []
+      },
+      "meals": {
+        "breakfast": "4 Egg Whites + 1 Whole Egg + Oats + अलसी",
+        "lunch": "2 रोटी (बिना घी) + दाल + सलाद + छाछ",
+        "dinner": "1 रोटी + पनीर/अंडा भुर्जी"
+      },
+      "sleepRule": "4 PM बाद चाय बंद, 9:30 PM फोन बंद, 10:30 PM गहरी नींद।",
+      "isSundayCheckIn": false,
+      "isMilestone": false
+    },
+    {
+      "day": 9,
+      "date": "2026-12-17",
+      "weekday": "गुरुवार",
+      "month": 1,
+      "kcalTarget": 1750,
+      "proteinTargetG": 100,
+      "workout": {
+        "title": "बॉडीवेट स्ट्रेंथ + कोर: Lunges, Glute Bridge, Mountain Climbers",
+        "timerType": "STRENGTH",
+        "durationSec": 1500,
+        "warmupSec": 0,
+        "runSec": 0,
+        "walkSec": 0,
+        "roundsOrPlankSec": 30,
+        "exercises": [
+          "Lunges — 3 x 12 each leg",
+          "Glute Bridge — 3 x 15",
+          "Mountain Climbers — 3 x 30 sec"
+        ]
+      },
+      "meals": {
+        "breakfast": "1 Scoop Protein + दलिया + 1 tsp अलसी",
+        "lunch": "2 रोटी (बिना घी) + सोया चंक्स + दही",
+        "dinner": "1 कटोरी मूंग दाल खिचड़ी + 3 Egg Whites"
+      },
+      "sleepRule": "4 PM बाद चाय बंद, 9:30 PM फोन बंद, 10:30 PM गहरी नींद।",
+      "isSundayCheckIn": false,
+      "isMilestone": false
+    },
+    {
+      "day": 10,
+      "date": "2026-12-18",
+      "weekday": "शुक्रवार",
+      "month": 1,
+      "kcalTarget": 1750,
+      "proteinTargetG": 100,
+      "workout": {
+        "title": "30 min आसान रनिंग (बिना रुके धीमी गति)",
+        "timerType": "STEADY",
+        "durationSec": 1800,
+        "warmupSec": 0,
+        "runSec": 0,
+        "walkSec": 0,
+        "roundsOrPlankSec": 0,
+        "exercises": []
+      },
+      "meals": {
+        "breakfast": "4 Egg Whites + 1 Whole Egg + 1 सेब + अलसी",
+        "lunch": "2 रोटी (बिना घी) + राजमा/चना + सलाद",
+        "dinner": "1 रोटी + हरी सब्जी + गाढ़ी दाल"
+      },
+      "sleepRule": "4 PM बाद चाय बंद, 9:30 PM फोन बंद, 10:30 PM गहरी नींद।",
+      "isSundayCheckIn": false,
+      "isMilestone": false
+    },
+    {
+      "day": 11,
+      "date": "2026-12-19",
+      "weekday": "शनिवार",
+      "month": 1,
+      "kcalTarget": 1750,
+      "proteinTargetG": 100,
+      "workout": {
+        "title": "एक्टिव रिकवरी: 30 min वॉक + पूरी बॉडी की स्ट्रेचिंग",
+        "timerType": "STEADY",
+        "durationSec": 1800,
+        "warmupSec": 0,
+        "runSec": 0,
+        "walkSec": 0,
+        "roundsOrPlankSec": 0,
+        "exercises": []
+      },
+      "meals": {
+        "breakfast": "1 Scoop Protein + Oats + बादाम/अखरोट",
+        "lunch": "2 रोटी (बिना घी) + दाल + पनीर भुर्जी",
+        "dinner": "1 कटोरी दलिया + 4 Egg Whites"
+      },
+      "sleepRule": "4 PM बाद चाय बंद, 9:30 PM फोन बंद, 10:30 PM गहरी नींद।",
+      "isSundayCheckIn": false,
+      "isMilestone": false
+    },
+    {
+      "day": 12,
+      "date": "2026-12-20",
+      "weekday": "रविवार",
+      "month": 1,
+      "kcalTarget": 1800,
+      "proteinTargetG": 95,
+      "workout": {
+        "title": "पूर्ण आराम (Rest) + सुबह खाली पेट वजन व कमर नाप चेक करें",
+        "timerType": "REST",
+        "durationSec": 0,
+        "warmupSec": 0,
+        "runSec": 0,
+        "walkSec": 0,
+        "roundsOrPlankSec": 0,
+        "exercises": []
+      },
+      "meals": {
+        "breakfast": "4 Egg Whites + 1 Whole Egg + पोहा (कम तेल)",
+        "lunch": "2 रोटी (बिना घी) + चना दाल + छाछ + सलाद",
+        "dinner": "संतुलित क्लीन डिनर: 1 रोटी + सोया सब्जी + सलाद (चीनी व तला हुआ शून्य)"
+      },
+      "sleepRule": "9:30 PM फोन बंद, 10:30 PM नींद + साप्ताहिक वजन व कमर नाप नोट करें।",
+      "isSundayCheckIn": true,
+      "isMilestone": false
+    },
+    {
+      "day": 13,
+      "date": "2026-12-21",
+      "weekday": "सोमवार",
+      "month": 1,
+      "kcalTarget": 1750,
+      "proteinTargetG": 100,
+      "workout": {
+        "title": "30 min आसान जॉगिंग + 10 min स्ट्रेचिंग",
+        "timerType": "STEADY",
+        "durationSec": 2400,
+        "warmupSec": 0,
+        "runSec": 0,
+        "walkSec": 0,
+        "roundsOrPlankSec": 0,
+        "exercises": []
+      },
+      "meals": {
+        "breakfast": "1 Scoop Protein + दलिया + 1 tsp अलसी",
+        "lunch": "2 रोटी (बिना घी) + मिक्स दाल + सलाद + छाछ",
+        "dinner": "1 कटोरी खिचड़ी + पनीर/अंडा भुर्जी"
+      },
+      "sleepRule": "4 PM बाद चाय बंद, 9:30 PM फोन बंद, 10:30 PM गहरी नींद।",
+      "isSundayCheckIn": false,
+      "isMilestone": false
+    },
+    {
+      "day": 14,
+      "date": "2026-12-22",
+      "weekday": "मंगलवार",
+      "month": 1,
+      "kcalTarget": 1750,
+      "proteinTargetG": 100,
+      "workout": {
+        "title": "बॉडीवेट स्ट्रेंथ: 3x10 Push-ups, 3x15 Squats, 3x30s Plank",
+        "timerType": "STRENGTH",
+        "durationSec": 1500,
+        "warmupSec": 0,
+        "runSec": 0,
+        "walkSec": 0,
+        "roundsOrPlankSec": 30,
+        "exercises": [
+          "Push-ups — 3 x 10",
+          "Squats — 3 x 15",
+          "Plank Hold — 3 x 30 sec"
+        ]
+      },
+      "meals": {
+        "breakfast": "4 Egg Whites + 1 Whole Egg + Oats + 1 tsp अलसी",
+        "lunch": "2 रोटी (बिना घी) + मूंग/अरहर दाल + हरी सब्जी + सलाद",
+        "dinner": "1 रोटी + 4 Egg Whites भुर्जी + सलाद"
+      },
+      "sleepRule": "4 PM बाद चाय बंद, 9:30 PM फोन बंद, 10:30 PM गहरी नींद।",
+      "isSundayCheckIn": false,
+      "isMilestone": false
+    },
+    {
+      "day": 15,
+      "date": "2026-12-23",
+      "weekday": "बुधवार",
+      "month": 1,
+      "kcalTarget": 1750,
+      "proteinTargetG": 100,
+      "workout": {
+        "title": "35 min तेज वॉक + हल्की जॉगिंग (Zone 2)",
+        "timerType": "STEADY",
+        "durationSec": 2100,
+        "warmupSec": 0,
+        "runSec": 0,
+        "walkSec": 0,
+        "roundsOrPlankSec": 0,
+        "exercises": []
+      },
+      "meals": {
+        "breakfast": "4 Egg Whites + 1 Whole Egg + Oats + अलसी",
+        "lunch": "2 रोटी (बिना घी) + दाल + सलाद + छाछ",
+        "dinner": "1 रोटी + पनीर/अंडा भुर्जी"
+      },
+      "sleepRule": "4 PM बाद चाय बंद, 9:30 PM फोन बंद, 10:30 PM गहरी नींद।",
+      "isSundayCheckIn": false,
+      "isMilestone": true
+    },
+    {
+      "day": 16,
+      "date": "2026-12-24",
+      "weekday": "गुरुवार",
+      "month": 1,
+      "kcalTarget": 1750,
+      "proteinTargetG": 100,
+      "workout": {
+        "title": "बॉडीवेट स्ट्रेंथ + कोर: Lunges, Glute Bridge, Mountain Climbers",
+        "timerType": "STRENGTH",
+        "durationSec": 1500,
+        "warmupSec": 0,
+        "runSec": 0,
+        "walkSec": 0,
+        "roundsOrPlankSec": 30,
+        "exercises": [
+          "Lunges — 3 x 12 each leg",
+          "Glute Bridge — 3 x 15",
+          "Mountain Climbers — 3 x 30 sec"
+        ]
+      },
+      "meals": {
+        "breakfast": "1 Scoop Protein + दलिया + 1 tsp अलसी",
+        "lunch": "2 रोटी (बिना घी) + सोया चंक्स + दही",
+        "dinner": "1 कटोरी मूंग दाल खिचड़ी + 3 Egg Whites"
+      },
+      "sleepRule": "4 PM बाद चाय बंद, 9:30 PM फोन बंद, 10:30 PM गहरी नींद।",
+      "isSundayCheckIn": false,
+      "isMilestone": false
+    },
+    {
+      "day": 17,
+      "date": "2026-12-25",
+      "weekday": "शुक्रवार",
+      "month": 1,
+      "kcalTarget": 1750,
+      "proteinTargetG": 100,
+      "workout": {
+        "title": "30 min आसान रनिंग (बिना रुके धीमी गति)",
+        "timerType": "STEADY",
+        "durationSec": 1800,
+        "warmupSec": 0,
+        "runSec": 0,
+        "walkSec": 0,
+        "roundsOrPlankSec": 0,
+        "exercises": []
+      },
+      "meals": {
+        "breakfast": "4 Egg Whites + 1 Whole Egg + 1 सेब + अलसी",
+        "lunch": "2 रोटी (बिना घी) + राजमा/चना + सलाद",
+        "dinner": "1 रोटी + हरी सब्जी + गाढ़ी दाल"
+      },
+      "sleepRule": "4 PM बाद चाय बंद, 9:30 PM फोन बंद, 10:30 PM गहरी नींद।",
+      "isSundayCheckIn": false,
+      "isMilestone": false
+    },
+    {
+      "day": 18,
+      "date": "2026-12-26",
+      "weekday": "शनिवार",
+      "month": 1,
+      "kcalTarget": 1750,
+      "proteinTargetG": 100,
+      "workout": {
+        "title": "एक्टिव रिकवरी: 30 min वॉक + पूरी बॉडी की स्ट्रेचिंग",
+        "timerType": "STEADY",
+        "durationSec": 1800,
+        "warmupSec": 0,
+        "runSec": 0,
+        "walkSec": 0,
+        "roundsOrPlankSec": 0,
+        "exercises": []
+      },
+      "meals": {
+        "breakfast": "1 Scoop Protein + Oats + बादाम/अखरोट",
+        "lunch": "2 रोटी (बिना घी) + दाल + पनीर भुर्जी",
+        "dinner": "1 कटोरी दलिया + 4 Egg Whites"
+      },
+      "sleepRule": "4 PM बाद चाय बंद, 9:30 PM फोन बंद, 10:30 PM गहरी नींद।",
+      "isSundayCheckIn": false,
+      "isMilestone": false
+    },
+    {
+      "day": 19,
+      "date": "2026-12-27",
+      "weekday": "रविवार",
+      "month": 1,
+      "kcalTarget": 1800,
+      "proteinTargetG": 95,
+      "workout": {
+        "title": "पूर्ण आराम (Rest) + सुबह खाली पेट वजन व कमर नाप चेक करें",
+        "timerType": "REST",
+        "durationSec": 0,
+        "warmupSec": 0,
+        "runSec": 0,
+        "walkSec": 0,
+        "roundsOrPlankSec": 0,
+        "exercises": []
+      },
+      "meals": {
+        "breakfast": "4 Egg Whites + 1 Whole Egg + पोहा (कम तेल)",
+        "lunch": "2 रोटी (बिना घी) + चना दाल + छाछ + सलाद",
+        "dinner": "संतुलित क्लीन डिनर: 1 रोटी + सोया सब्जी + सलाद (चीनी व तला हुआ शून्य)"
+      },
+      "sleepRule": "9:30 PM फोन बंद, 10:30 PM नींद + साप्ताहिक वजन व कमर नाप नोट करें।",
+      "isSundayCheckIn": true,
+      "isMilestone": false
+    },
+    {
+      "day": 20,
+      "date": "2026-12-28",
+      "weekday": "सोमवार",
+      "month": 1,
+      "kcalTarget": 1750,
+      "proteinTargetG": 100,
+      "workout": {
+        "title": "30 min आसान जॉगिंग + 10 min स्ट्रेचिंग",
+        "timerType": "STEADY",
+        "durationSec": 2400,
+        "warmupSec": 0,
+        "runSec": 0,
+        "walkSec": 0,
+        "roundsOrPlankSec": 0,
+        "exercises": []
+      },
+      "meals": {
+        "breakfast": "1 Scoop Protein + दलिया + 1 tsp अलसी",
+        "lunch": "2 रोटी (बिना घी) + मिक्स दाल + सलाद + छाछ",
+        "dinner": "1 कटोरी खिचड़ी + पनीर/अंडा भुर्जी"
+      },
+      "sleepRule": "4 PM बाद चाय बंद, 9:30 PM फोन बंद, 10:30 PM गहरी नींद।",
+      "isSundayCheckIn": false,
+      "isMilestone": false
+    },
+    {
+      "day": 21,
+      "date": "2026-12-29",
+      "weekday": "मंगलवार",
+      "month": 1,
+      "kcalTarget": 1750,
+      "proteinTargetG": 100,
+      "workout": {
+        "title": "बॉडीवेट स्ट्रेंथ: 3x10 Push-ups, 3x15 Squats, 3x30s Plank",
+        "timerType": "STRENGTH",
+        "durationSec": 1500,
+        "warmupSec": 0,
+        "runSec": 0,
+        "walkSec": 0,
+        "roundsOrPlankSec": 30,
+        "exercises": [
+          "Push-ups — 3 x 10",
+          "Squats — 3 x 15",
+          "Plank Hold — 3 x 30 sec"
+        ]
+      },
+      "meals": {
+        "breakfast": "4 Egg Whites + 1 Whole Egg + Oats + 1 tsp अलसी",
+        "lunch": "2 रोटी (बिना घी) + मूंग/अरहर दाल + हरी सब्जी + सलाद",
+        "dinner": "1 रोटी + 4 Egg Whites भुर्जी + सलाद"
+      },
+      "sleepRule": "4 PM बाद चाय बंद, 9:30 PM फोन बंद, 10:30 PM गहरी नींद।",
+      "isSundayCheckIn": false,
+      "isMilestone": false
+    },
+    {
+      "day": 22,
+      "date": "2026-12-30",
+      "weekday": "बुधवार",
+      "month": 1,
+      "kcalTarget": 1750,
+      "proteinTargetG": 100,
+      "workout": {
+        "title": "35 min तेज वॉक + हल्की जॉगिंग (Zone 2)",
+        "timerType": "STEADY",
+        "durationSec": 2100,
+        "warmupSec": 0,
+        "runSec": 0,
+        "walkSec": 0,
+        "roundsOrPlankSec": 0,
+        "exercises": []
+      },
+      "meals": {
+        "breakfast": "4 Egg Whites + 1 Whole Egg + Oats + अलसी",
+        "lunch": "2 रोटी (बिना घी) + दाल + सलाद + छाछ",
+        "dinner": "1 रोटी + पनीर/अंडा भुर्जी"
+      },
+      "sleepRule": "4 PM बाद चाय बंद, 9:30 PM फोन बंद, 10:30 PM गहरी नींद।",
+      "isSundayCheckIn": false,
+      "isMilestone": false
+    },
+    {
+      "day": 23,
+      "date": "2026-12-31",
+      "weekday": "गुरुवार",
+      "month": 1,
+      "kcalTarget": 1750,
+      "proteinTargetG": 100,
+      "workout": {
+        "title": "बॉडीवेट स्ट्रेंथ + कोर: Lunges, Glute Bridge, Mountain Climbers",
+        "timerType": "STRENGTH",
+        "durationSec": 1500,
+        "warmupSec": 0,
+        "runSec": 0,
+        "walkSec": 0,
+        "roundsOrPlankSec": 30,
+        "exercises": [
+          "Lunges — 3 x 12 each leg",
+          "Glute Bridge — 3 x 15",
+          "Mountain Climbers — 3 x 30 sec"
+        ]
+      },
+      "meals": {
+        "breakfast": "1 Scoop Protein + दलिया + 1 tsp अलसी",
+        "lunch": "2 रोटी (बिना घी) + सोया चंक्स + दही",
+        "dinner": "1 कटोरी मूंग दाल खिचड़ी + 3 Egg Whites"
+      },
+      "sleepRule": "4 PM बाद चाय बंद, 9:30 PM फोन बंद, 10:30 PM गहरी नींद।",
+      "isSundayCheckIn": false,
+      "isMilestone": false
+    },
+    {
+      "day": 24,
+      "date": "2027-01-01",
+      "weekday": "शुक्रवार",
+      "month": 1,
+      "kcalTarget": 1750,
+      "proteinTargetG": 100,
+      "workout": {
+        "title": "30 min आसान रनिंग (बिना रुके धीमी गति)",
+        "timerType": "STEADY",
+        "durationSec": 1800,
+        "warmupSec": 0,
+        "runSec": 0,
+        "walkSec": 0,
+        "roundsOrPlankSec": 0,
+        "exercises": []
+      },
+      "meals": {
+        "breakfast": "4 Egg Whites + 1 Whole Egg + 1 सेब + अलसी",
+        "lunch": "2 रोटी (बिना घी) + राजमा/चना + सलाद",
+        "dinner": "1 रोटी + हरी सब्जी + गाढ़ी दाल"
+      },
+      "sleepRule": "4 PM बाद चाय बंद, 9:30 PM फोन बंद, 10:30 PM गहरी नींद।",
+      "isSundayCheckIn": false,
+      "isMilestone": false
+    },
+    {
+      "day": 25,
+      "date": "2027-01-02",
+      "weekday": "शनिवार",
+      "month": 1,
+      "kcalTarget": 1750,
+      "proteinTargetG": 100,
+      "workout": {
+        "title": "एक्टिव रिकवरी: 30 min वॉक + पूरी बॉडी की स्ट्रेचिंग",
+        "timerType": "STEADY",
+        "durationSec": 1800,
+        "warmupSec": 0,
+        "runSec": 0,
+        "walkSec": 0,
+        "roundsOrPlankSec": 0,
+        "exercises": []
+      },
+      "meals": {
+        "breakfast": "1 Scoop Protein + Oats + बादाम/अखरोट",
+        "lunch": "2 रोटी (बिना घी) + दाल + पनीर भुर्जी",
+        "dinner": "1 कटोरी दलिया + 4 Egg Whites"
+      },
+      "sleepRule": "4 PM बाद चाय बंद, 9:30 PM फोन बंद, 10:30 PM गहरी नींद।",
+      "isSundayCheckIn": false,
+      "isMilestone": false
+    },
+    {
+      "day": 26,
+      "date": "2027-01-03",
+      "weekday": "रविवार",
+      "month": 1,
+      "kcalTarget": 1800,
+      "proteinTargetG": 95,
+      "workout": {
+        "title": "पूर्ण आराम (Rest) + सुबह खाली पेट वजन व कमर नाप चेक करें",
+        "timerType": "REST",
+        "durationSec": 0,
+        "warmupSec": 0,
+        "runSec": 0,
+        "walkSec": 0,
+        "roundsOrPlankSec": 0,
+        "exercises": []
+      },
+      "meals": {
+        "breakfast": "4 Egg Whites + 1 Whole Egg + पोहा (कम तेल)",
+        "lunch": "2 रोटी (बिना घी) + चना दाल + छाछ + सलाद",
+        "dinner": "संतुलित क्लीन डिनर: 1 रोटी + सोया सब्जी + सलाद (चीनी व तला हुआ शून्य)"
+      },
+      "sleepRule": "9:30 PM फोन बंद, 10:30 PM नींद + साप्ताहिक वजन व कमर नाप नोट करें।",
+      "isSundayCheckIn": true,
+      "isMilestone": false
+    },
+    {
+      "day": 27,
+      "date": "2027-01-04",
+      "weekday": "सोमवार",
+      "month": 1,
+      "kcalTarget": 1750,
+      "proteinTargetG": 100,
+      "workout": {
+        "title": "30 min आसान जॉगिंग + 10 min स्ट्रेचिंग",
+        "timerType": "STEADY",
+        "durationSec": 2400,
+        "warmupSec": 0,
+        "runSec": 0,
+        "walkSec": 0,
+        "roundsOrPlankSec": 0,
+        "exercises": []
+      },
+      "meals": {
+        "breakfast": "1 Scoop Protein + दलिया + 1 tsp अलसी",
+        "lunch": "2 रोटी (बिना घी) + मिक्स दाल + सलाद + छाछ",
+        "dinner": "1 कटोरी खिचड़ी + पनीर/अंडा भुर्जी"
+      },
+      "sleepRule": "4 PM बाद चाय बंद, 9:30 PM फोन बंद, 10:30 PM गहरी नींद।",
+      "isSundayCheckIn": false,
+      "isMilestone": false
+    },
+    {
+      "day": 28,
+      "date": "2027-01-05",
+      "weekday": "मंगलवार",
+      "month": 1,
+      "kcalTarget": 1750,
+      "proteinTargetG": 100,
+      "workout": {
+        "title": "बॉडीवेट स्ट्रेंथ: 3x10 Push-ups, 3x15 Squats, 3x30s Plank",
+        "timerType": "STRENGTH",
+        "durationSec": 1500,
+        "warmupSec": 0,
+        "runSec": 0,
+        "walkSec": 0,
+        "roundsOrPlankSec": 30,
+        "exercises": [
+          "Push-ups — 3 x 10",
+          "Squats — 3 x 15",
+          "Plank Hold — 3 x 30 sec"
+        ]
+      },
+      "meals": {
+        "breakfast": "4 Egg Whites + 1 Whole Egg + Oats + 1 tsp अलसी",
+        "lunch": "2 रोटी (बिना घी) + मूंग/अरहर दाल + हरी सब्जी + सलाद",
+        "dinner": "1 रोटी + 4 Egg Whites भुर्जी + सलाद"
+      },
+      "sleepRule": "4 PM बाद चाय बंद, 9:30 PM फोन बंद, 10:30 PM गहरी नींद।",
+      "isSundayCheckIn": false,
+      "isMilestone": false
+    },
+    {
+      "day": 29,
+      "date": "2027-01-06",
+      "weekday": "बुधवार",
+      "month": 1,
+      "kcalTarget": 1750,
+      "proteinTargetG": 100,
+      "workout": {
+        "title": "35 min तेज वॉक + हल्की जॉगिंग (Zone 2)",
+        "timerType": "STEADY",
+        "durationSec": 2100,
+        "warmupSec": 0,
+        "runSec": 0,
+        "walkSec": 0,
+        "roundsOrPlankSec": 0,
+        "exercises": []
+      },
+      "meals": {
+        "breakfast": "4 Egg Whites + 1 Whole Egg + Oats + अलसी",
+        "lunch": "2 रोटी (बिना घी) + दाल + सलाद + छाछ",
+        "dinner": "1 रोटी + पनीर/अंडा भुर्जी"
+      },
+      "sleepRule": "4 PM बाद चाय बंद, 9:30 PM फोन बंद, 10:30 PM गहरी नींद।",
+      "isSundayCheckIn": false,
+      "isMilestone": false
+    },
+    {
+      "day": 30,
+      "date": "2027-01-07",
+      "weekday": "गुरुवार",
+      "month": 1,
+      "kcalTarget": 1750,
+      "proteinTargetG": 100,
+      "workout": {
+        "title": "बॉडीवेट स्ट्रेंथ + कोर: Lunges, Glute Bridge, Mountain Climbers",
+        "timerType": "STRENGTH",
+        "durationSec": 1500,
+        "warmupSec": 0,
+        "runSec": 0,
+        "walkSec": 0,
+        "roundsOrPlankSec": 30,
+        "exercises": [
+          "Lunges — 3 x 12 each leg",
+          "Glute Bridge — 3 x 15",
+          "Mountain Climbers — 3 x 30 sec"
+        ]
+      },
+      "meals": {
+        "breakfast": "1 Scoop Protein + दलिया + 1 tsp अलसी",
+        "lunch": "2 रोटी (बिना घी) + सोया चंक्स + दही",
+        "dinner": "1 कटोरी मूंग दाल खिचड़ी + 3 Egg Whites"
+      },
+      "sleepRule": "4 PM बाद चाय बंद, 9:30 PM फोन बंद, 10:30 PM गहरी नींद।",
+      "isSundayCheckIn": false,
+      "isMilestone": true
+    },
+    {
+      "day": 31,
+      "date": "2027-01-08",
+      "weekday": "शुक्रवार",
+      "month": 2,
+      "kcalTarget": 1680,
+      "proteinTargetG": 105,
+      "workout": {
+        "title": "40 min लगातार धीमी-मध्यम रनिंग",
+        "timerType": "STEADY",
+        "durationSec": 2400,
+        "warmupSec": 0,
+        "runSec": 0,
+        "walkSec": 0,
+        "roundsOrPlankSec": 0,
+        "exercises": []
+      },
+      "meals": {
+        "breakfast": "Oats + 5 Egg Whites + 1 tsp अलसी",
+        "lunch": "2 रोटी (बिना घी) + गाढ़ी दाल + सलाद",
+        "dinner": "बिना रोटी: 100g लो-फैट पनीर/चिकन + सब्जी"
+      },
+      "sleepRule": "4 PM बाद चाय बंद, 9:30 PM फोन बंद, 10:30 PM गहरी नींद।",
+      "isSundayCheckIn": false,
+      "isMilestone": false
+    },
+    {
+      "day": 32,
+      "date": "2027-01-09",
+      "weekday": "शनिवार",
+      "month": 2,
+      "kcalTarget": 1680,
+      "proteinTargetG": 105,
+      "workout": {
+        "title": "एक्टिव रिकवरी: 35 min तेज वॉक + लेग स्ट्रेचिंग",
+        "timerType": "STEADY",
+        "durationSec": 2100,
+        "warmupSec": 0,
+        "runSec": 0,
+        "walkSec": 0,
+        "roundsOrPlankSec": 0,
+        "exercises": []
+      },
+      "meals": {
+        "breakfast": "1 Scoop Protein + दलिया + बादाम",
+        "lunch": "2 रोटी (बिना घी) + सोया चंक्स + छाछ",
+        "dinner": "1 कटोरी मूंग दाल + 4 Egg Whites भुर्जी"
+      },
+      "sleepRule": "4 PM बाद चाय बंद, 9:30 PM फोन बंद, 10:30 PM गहरी नींद।",
+      "isSundayCheckIn": false,
+      "isMilestone": false
+    },
+    {
+      "day": 33,
+      "date": "2027-01-10",
+      "weekday": "रविवार",
+      "month": 2,
+      "kcalTarget": 1700,
+      "proteinTargetG": 100,
+      "workout": {
+        "title": "पूर्ण आराम (Rest) + साप्ताहिक वजन व कमर नाप चेक",
+        "timerType": "REST",
+        "durationSec": 0,
+        "warmupSec": 0,
+        "runSec": 0,
+        "walkSec": 0,
+        "roundsOrPlankSec": 0,
+        "exercises": []
+      },
+      "meals": {
+        "breakfast": "4 Egg Whites + 1 Whole Egg + 1 अमरूद/सेब",
+        "lunch": "रविवार क्लीन मील: 2 रोटी + राजमा/छोले + सलाद (घी शून्य)",
+        "dinner": "1 रोटी + गाढ़ी दाल + हरी सब्जी + 3.5L पानी पूरा"
+      },
+      "sleepRule": "9:30 PM फोन बंद, 10:30 PM नींद + साप्ताहिक वजन व कमर नाप नोट करें।",
+      "isSundayCheckIn": true,
+      "isMilestone": false
+    },
+    {
+      "day": 34,
+      "date": "2027-01-11",
+      "weekday": "सोमवार",
+      "month": 2,
+      "kcalTarget": 1680,
+      "proteinTargetG": 105,
+      "workout": {
+        "title": "35 min रनिंग + 5 min कूल डाउन वॉक",
+        "timerType": "STEADY",
+        "durationSec": 2400,
+        "warmupSec": 0,
+        "runSec": 0,
+        "walkSec": 0,
+        "roundsOrPlankSec": 0,
+        "exercises": []
+      },
+      "meals": {
+        "breakfast": "1 Scoop Protein + Oats + अखरोट",
+        "lunch": "2 रोटी (बिना घी) + दाल + दही",
+        "dinner": "बिना रोटी: सोया/पनीर भुर्जी + सूप/सलाद"
+      },
+      "sleepRule": "4 PM बाद चाय बंद, 9:30 PM फोन बंद, 10:30 PM गहरी नींद।",
+      "isSundayCheckIn": false,
+      "isMilestone": false
+    },
+    {
+      "day": 35,
+      "date": "2027-01-12",
+      "weekday": "मंगलवार",
+      "month": 2,
+      "kcalTarget": 1680,
+      "proteinTargetG": 105,
+      "workout": {
+        "title": "स्ट्रेंथ ट्रेनिंग: 4x12 Push-ups, 4x15 Squats, 3x45s Plank",
+        "timerType": "STRENGTH",
+        "durationSec": 1800,
+        "warmupSec": 0,
+        "runSec": 0,
+        "walkSec": 0,
+        "roundsOrPlankSec": 45,
+        "exercises": [
+          "Push-ups — 4 x 12",
+          "Squats — 4 x 15",
+          "Plank Hold — 3 x 45 sec"
+        ]
+      },
+      "meals": {
+        "breakfast": "5 Egg Whites + दलिया + 1 tsp अलसी",
+        "lunch": "2 रोटी (बिना घी) + चना दाल + सलाद",
+        "dinner": "1 कटोरी मूंग दाल खिचड़ी + 3 Egg Whites"
+      },
+      "sleepRule": "4 PM बाद चाय बंद, 9:30 PM फोन बंद, 10:30 PM गहरी नींद।",
+      "isSundayCheckIn": false,
+      "isMilestone": false
+    },
+    {
+      "day": 36,
+      "date": "2027-01-13",
+      "weekday": "बुधवार",
+      "month": 2,
+      "kcalTarget": 1680,
+      "proteinTargetG": 105,
+      "workout": {
+        "title": "इंटरवल रनिंग: 5 min वॉक + (1 min तेज दौड़ + 2 min वॉक) x 6 राउंड",
+        "timerType": "HIIT",
+        "durationSec": 1380,
+        "warmupSec": 300,
+        "runSec": 60,
+        "walkSec": 120,
+        "roundsOrPlankSec": 6,
+        "exercises": []
+      },
+      "meals": {
+        "breakfast": "1 Scoop Protein + 1 फल + बादाम",
+        "lunch": "2 रोटी (बिना घी) + मिक्स दाल + छाछ",
+        "dinner": "1 रोटी + अंडा भुर्जी/पनीर + सब्जी"
+      },
+      "sleepRule": "4 PM बाद चाय बंद, 9:30 PM फोन बंद, 10:30 PM गहरी नींद।",
+      "isSundayCheckIn": false,
+      "isMilestone": false
+    },
+    {
+      "day": 37,
+      "date": "2027-01-14",
+      "weekday": "गुरुवार",
+      "month": 2,
+      "kcalTarget": 1680,
+      "proteinTargetG": 105,
+      "workout": {
+        "title": "अपर बॉडी व कोर: Incline/Normal Push-ups, Crunches, Superman Hold",
+        "timerType": "STRENGTH",
+        "durationSec": 1500,
+        "warmupSec": 0,
+        "runSec": 0,
+        "walkSec": 0,
+        "roundsOrPlankSec": 45,
+        "exercises": [
+          "Incline / Normal Push-ups — 4 x 12",
+          "Crunches — 3 x 20",
+          "Superman Hold — 3 x 45 sec"
+        ]
+      },
+      "meals": {
+        "breakfast": "5 Egg Whites + Oats + 1 tsp अलसी",
+        "lunch": "2 रोटी (बिना घी) + राजमा/सोया + सलाद",
+        "dinner": "1 कटोरी दाल + पनीर/अंडा + हरी सब्जी"
+      },
+      "sleepRule": "4 PM बाद चाय बंद, 9:30 PM फोन बंद, 10:30 PM गहरी नींद।",
+      "isSundayCheckIn": false,
+      "isMilestone": false
+    },
+    {
+      "day": 38,
+      "date": "2027-01-15",
+      "weekday": "शुक्रवार",
+      "month": 2,
+      "kcalTarget": 1680,
+      "proteinTargetG": 105,
+      "workout": {
+        "title": "40 min लगातार धीमी-मध्यम रनिंग",
+        "timerType": "STEADY",
+        "durationSec": 2400,
+        "warmupSec": 0,
+        "runSec": 0,
+        "walkSec": 0,
+        "roundsOrPlankSec": 0,
+        "exercises": []
+      },
+      "meals": {
+        "breakfast": "Oats + 5 Egg Whites + 1 tsp अलसी",
+        "lunch": "2 रोटी (बिना घी) + गाढ़ी दाल + सलाद",
+        "dinner": "बिना रोटी: 100g लो-फैट पनीर/चिकन + सब्जी"
+      },
+      "sleepRule": "4 PM बाद चाय बंद, 9:30 PM फोन बंद, 10:30 PM गहरी नींद।",
+      "isSundayCheckIn": false,
+      "isMilestone": false
+    },
+    {
+      "day": 39,
+      "date": "2027-01-16",
+      "weekday": "शनिवार",
+      "month": 2,
+      "kcalTarget": 1680,
+      "proteinTargetG": 105,
+      "workout": {
+        "title": "एक्टिव रिकवरी: 35 min तेज वॉक + लेग स्ट्रेचिंग",
+        "timerType": "STEADY",
+        "durationSec": 2100,
+        "warmupSec": 0,
+        "runSec": 0,
+        "walkSec": 0,
+        "roundsOrPlankSec": 0,
+        "exercises": []
+      },
+      "meals": {
+        "breakfast": "1 Scoop Protein + दलिया + बादाम",
+        "lunch": "2 रोटी (बिना घी) + सोया चंक्स + छाछ",
+        "dinner": "1 कटोरी मूंग दाल + 4 Egg Whites भुर्जी"
+      },
+      "sleepRule": "4 PM बाद चाय बंद, 9:30 PM फोन बंद, 10:30 PM गहरी नींद।",
+      "isSundayCheckIn": false,
+      "isMilestone": false
+    },
+    {
+      "day": 40,
+      "date": "2027-01-17",
+      "weekday": "रविवार",
+      "month": 2,
+      "kcalTarget": 1700,
+      "proteinTargetG": 100,
+      "workout": {
+        "title": "पूर्ण आराम (Rest) + साप्ताहिक वजन व कमर नाप चेक",
+        "timerType": "REST",
+        "durationSec": 0,
+        "warmupSec": 0,
+        "runSec": 0,
+        "walkSec": 0,
+        "roundsOrPlankSec": 0,
+        "exercises": []
+      },
+      "meals": {
+        "breakfast": "4 Egg Whites + 1 Whole Egg + 1 अमरूद/सेब",
+        "lunch": "रविवार क्लीन मील: 2 रोटी + राजमा/छोले + सलाद (घी शून्य)",
+        "dinner": "1 रोटी + गाढ़ी दाल + हरी सब्जी + 3.5L पानी पूरा"
+      },
+      "sleepRule": "9:30 PM फोन बंद, 10:30 PM नींद + साप्ताहिक वजन व कमर नाप नोट करें।",
+      "isSundayCheckIn": true,
+      "isMilestone": false
+    },
+    {
+      "day": 41,
+      "date": "2027-01-18",
+      "weekday": "सोमवार",
+      "month": 2,
+      "kcalTarget": 1680,
+      "proteinTargetG": 105,
+      "workout": {
+        "title": "35 min रनिंग + 5 min कूल डाउन वॉक",
+        "timerType": "STEADY",
+        "durationSec": 2400,
+        "warmupSec": 0,
+        "runSec": 0,
+        "walkSec": 0,
+        "roundsOrPlankSec": 0,
+        "exercises": []
+      },
+      "meals": {
+        "breakfast": "1 Scoop Protein + Oats + अखरोट",
+        "lunch": "2 रोटी (बिना घी) + दाल + दही",
+        "dinner": "बिना रोटी: सोया/पनीर भुर्जी + सूप/सलाद"
+      },
+      "sleepRule": "4 PM बाद चाय बंद, 9:30 PM फोन बंद, 10:30 PM गहरी नींद।",
+      "isSundayCheckIn": false,
+      "isMilestone": false
+    },
+    {
+      "day": 42,
+      "date": "2027-01-19",
+      "weekday": "मंगलवार",
+      "month": 2,
+      "kcalTarget": 1680,
+      "proteinTargetG": 105,
+      "workout": {
+        "title": "स्ट्रेंथ ट्रेनिंग: 4x12 Push-ups, 4x15 Squats, 3x45s Plank",
+        "timerType": "STRENGTH",
+        "durationSec": 1800,
+        "warmupSec": 0,
+        "runSec": 0,
+        "walkSec": 0,
+        "roundsOrPlankSec": 45,
+        "exercises": [
+          "Push-ups — 4 x 12",
+          "Squats — 4 x 15",
+          "Plank Hold — 3 x 45 sec"
+        ]
+      },
+      "meals": {
+        "breakfast": "5 Egg Whites + दलिया + 1 tsp अलसी",
+        "lunch": "2 रोटी (बिना घी) + चना दाल + सलाद",
+        "dinner": "1 कटोरी मूंग दाल खिचड़ी + 3 Egg Whites"
+      },
+      "sleepRule": "4 PM बाद चाय बंद, 9:30 PM फोन बंद, 10:30 PM गहरी नींद।",
+      "isSundayCheckIn": false,
+      "isMilestone": false
+    },
+    {
+      "day": 43,
+      "date": "2027-01-20",
+      "weekday": "बुधवार",
+      "month": 2,
+      "kcalTarget": 1680,
+      "proteinTargetG": 105,
+      "workout": {
+        "title": "इंटरवल रनिंग: 5 min वॉक + (1 min तेज दौड़ + 2 min वॉक) x 6 राउंड",
+        "timerType": "HIIT",
+        "durationSec": 1380,
+        "warmupSec": 300,
+        "runSec": 60,
+        "walkSec": 120,
+        "roundsOrPlankSec": 6,
+        "exercises": []
+      },
+      "meals": {
+        "breakfast": "1 Scoop Protein + 1 फल + बादाम",
+        "lunch": "2 रोटी (बिना घी) + मिक्स दाल + छाछ",
+        "dinner": "1 रोटी + अंडा भुर्जी/पनीर + सब्जी"
+      },
+      "sleepRule": "4 PM बाद चाय बंद, 9:30 PM फोन बंद, 10:30 PM गहरी नींद।",
+      "isSundayCheckIn": false,
+      "isMilestone": false
+    },
+    {
+      "day": 44,
+      "date": "2027-01-21",
+      "weekday": "गुरुवार",
+      "month": 2,
+      "kcalTarget": 1680,
+      "proteinTargetG": 105,
+      "workout": {
+        "title": "अपर बॉडी व कोर: Incline/Normal Push-ups, Crunches, Superman Hold",
+        "timerType": "STRENGTH",
+        "durationSec": 1500,
+        "warmupSec": 0,
+        "runSec": 0,
+        "walkSec": 0,
+        "roundsOrPlankSec": 45,
+        "exercises": [
+          "Incline / Normal Push-ups — 4 x 12",
+          "Crunches — 3 x 20",
+          "Superman Hold — 3 x 45 sec"
+        ]
+      },
+      "meals": {
+        "breakfast": "5 Egg Whites + Oats + 1 tsp अलसी",
+        "lunch": "2 रोटी (बिना घी) + राजमा/सोया + सलाद",
+        "dinner": "1 कटोरी दाल + पनीर/अंडा + हरी सब्जी"
+      },
+      "sleepRule": "4 PM बाद चाय बंद, 9:30 PM फोन बंद, 10:30 PM गहरी नींद।",
+      "isSundayCheckIn": false,
+      "isMilestone": false
+    },
+    {
+      "day": 45,
+      "date": "2027-01-22",
+      "weekday": "शुक्रवार",
+      "month": 2,
+      "kcalTarget": 1680,
+      "proteinTargetG": 105,
+      "workout": {
+        "title": "40 min लगातार धीमी-मध्यम रनिंग",
+        "timerType": "STEADY",
+        "durationSec": 2400,
+        "warmupSec": 0,
+        "runSec": 0,
+        "walkSec": 0,
+        "roundsOrPlankSec": 0,
+        "exercises": []
+      },
+      "meals": {
+        "breakfast": "Oats + 5 Egg Whites + 1 tsp अलसी",
+        "lunch": "2 रोटी (बिना घी) + गाढ़ी दाल + सलाद",
+        "dinner": "बिना रोटी: 100g लो-फैट पनीर/चिकन + सब्जी"
+      },
+      "sleepRule": "4 PM बाद चाय बंद, 9:30 PM फोन बंद, 10:30 PM गहरी नींद।",
+      "isSundayCheckIn": false,
+      "isMilestone": false
+    },
+    {
+      "day": 46,
+      "date": "2027-01-23",
+      "weekday": "शनिवार",
+      "month": 2,
+      "kcalTarget": 1680,
+      "proteinTargetG": 105,
+      "workout": {
+        "title": "एक्टिव रिकवरी: 35 min तेज वॉक + लेग स्ट्रेचिंग",
+        "timerType": "STEADY",
+        "durationSec": 2100,
+        "warmupSec": 0,
+        "runSec": 0,
+        "walkSec": 0,
+        "roundsOrPlankSec": 0,
+        "exercises": []
+      },
+      "meals": {
+        "breakfast": "1 Scoop Protein + दलिया + बादाम",
+        "lunch": "2 रोटी (बिना घी) + सोया चंक्स + छाछ",
+        "dinner": "1 कटोरी मूंग दाल + 4 Egg Whites भुर्जी"
+      },
+      "sleepRule": "4 PM बाद चाय बंद, 9:30 PM फोन बंद, 10:30 PM गहरी नींद।",
+      "isSundayCheckIn": false,
+      "isMilestone": false
+    },
+    {
+      "day": 47,
+      "date": "2027-01-24",
+      "weekday": "रविवार",
+      "month": 2,
+      "kcalTarget": 1700,
+      "proteinTargetG": 100,
+      "workout": {
+        "title": "पूर्ण आराम (Rest) + साप्ताहिक वजन व कमर नाप चेक",
+        "timerType": "REST",
+        "durationSec": 0,
+        "warmupSec": 0,
+        "runSec": 0,
+        "walkSec": 0,
+        "roundsOrPlankSec": 0,
+        "exercises": []
+      },
+      "meals": {
+        "breakfast": "4 Egg Whites + 1 Whole Egg + 1 अमरूद/सेब",
+        "lunch": "रविवार क्लीन मील: 2 रोटी + राजमा/छोले + सलाद (घी शून्य)",
+        "dinner": "1 रोटी + गाढ़ी दाल + हरी सब्जी + 3.5L पानी पूरा"
+      },
+      "sleepRule": "9:30 PM फोन बंद, 10:30 PM नींद + साप्ताहिक वजन व कमर नाप नोट करें।",
+      "isSundayCheckIn": true,
+      "isMilestone": false
+    },
+    {
+      "day": 48,
+      "date": "2027-01-25",
+      "weekday": "सोमवार",
+      "month": 2,
+      "kcalTarget": 1680,
+      "proteinTargetG": 105,
+      "workout": {
+        "title": "35 min रनिंग + 5 min कूल डाउन वॉक",
+        "timerType": "STEADY",
+        "durationSec": 2400,
+        "warmupSec": 0,
+        "runSec": 0,
+        "walkSec": 0,
+        "roundsOrPlankSec": 0,
+        "exercises": []
+      },
+      "meals": {
+        "breakfast": "1 Scoop Protein + Oats + अखरोट",
+        "lunch": "2 रोटी (बिना घी) + दाल + दही",
+        "dinner": "बिना रोटी: सोया/पनीर भुर्जी + सूप/सलाद"
+      },
+      "sleepRule": "4 PM बाद चाय बंद, 9:30 PM फोन बंद, 10:30 PM गहरी नींद।",
+      "isSundayCheckIn": false,
+      "isMilestone": false
+    },
+    {
+      "day": 49,
+      "date": "2027-01-26",
+      "weekday": "मंगलवार",
+      "month": 2,
+      "kcalTarget": 1680,
+      "proteinTargetG": 105,
+      "workout": {
+        "title": "स्ट्रेंथ ट्रेनिंग: 4x12 Push-ups, 4x15 Squats, 3x45s Plank",
+        "timerType": "STRENGTH",
+        "durationSec": 1800,
+        "warmupSec": 0,
+        "runSec": 0,
+        "walkSec": 0,
+        "roundsOrPlankSec": 45,
+        "exercises": [
+          "Push-ups — 4 x 12",
+          "Squats — 4 x 15",
+          "Plank Hold — 3 x 45 sec"
+        ]
+      },
+      "meals": {
+        "breakfast": "5 Egg Whites + दलिया + 1 tsp अलसी",
+        "lunch": "2 रोटी (बिना घी) + चना दाल + सलाद",
+        "dinner": "1 कटोरी मूंग दाल खिचड़ी + 3 Egg Whites"
+      },
+      "sleepRule": "4 PM बाद चाय बंद, 9:30 PM फोन बंद, 10:30 PM गहरी नींद।",
+      "isSundayCheckIn": false,
+      "isMilestone": false
+    },
+    {
+      "day": 50,
+      "date": "2027-01-27",
+      "weekday": "बुधवार",
+      "month": 2,
+      "kcalTarget": 1680,
+      "proteinTargetG": 105,
+      "workout": {
+        "title": "इंटरवल रनिंग: 5 min वॉक + (1 min तेज दौड़ + 2 min वॉक) x 6 राउंड",
+        "timerType": "HIIT",
+        "durationSec": 1380,
+        "warmupSec": 300,
+        "runSec": 60,
+        "walkSec": 120,
+        "roundsOrPlankSec": 6,
+        "exercises": []
+      },
+      "meals": {
+        "breakfast": "1 Scoop Protein + 1 फल + बादाम",
+        "lunch": "2 रोटी (बिना घी) + मिक्स दाल + छाछ",
+        "dinner": "1 रोटी + अंडा भुर्जी/पनीर + सब्जी"
+      },
+      "sleepRule": "4 PM बाद चाय बंद, 9:30 PM फोन बंद, 10:30 PM गहरी नींद।",
+      "isSundayCheckIn": false,
+      "isMilestone": false
+    },
+    {
+      "day": 51,
+      "date": "2027-01-28",
+      "weekday": "गुरुवार",
+      "month": 2,
+      "kcalTarget": 1680,
+      "proteinTargetG": 105,
+      "workout": {
+        "title": "अपर बॉडी व कोर: Incline/Normal Push-ups, Crunches, Superman Hold",
+        "timerType": "STRENGTH",
+        "durationSec": 1500,
+        "warmupSec": 0,
+        "runSec": 0,
+        "walkSec": 0,
+        "roundsOrPlankSec": 45,
+        "exercises": [
+          "Incline / Normal Push-ups — 4 x 12",
+          "Crunches — 3 x 20",
+          "Superman Hold — 3 x 45 sec"
+        ]
+      },
+      "meals": {
+        "breakfast": "5 Egg Whites + Oats + 1 tsp अलसी",
+        "lunch": "2 रोटी (बिना घी) + राजमा/सोया + सलाद",
+        "dinner": "1 कटोरी दाल + पनीर/अंडा + हरी सब्जी"
+      },
+      "sleepRule": "4 PM बाद चाय बंद, 9:30 PM फोन बंद, 10:30 PM गहरी नींद।",
+      "isSundayCheckIn": false,
+      "isMilestone": false
+    },
+    {
+      "day": 52,
+      "date": "2027-01-29",
+      "weekday": "शुक्रवार",
+      "month": 2,
+      "kcalTarget": 1680,
+      "proteinTargetG": 105,
+      "workout": {
+        "title": "40 min लगातार धीमी-मध्यम रनिंग",
+        "timerType": "STEADY",
+        "durationSec": 2400,
+        "warmupSec": 0,
+        "runSec": 0,
+        "walkSec": 0,
+        "roundsOrPlankSec": 0,
+        "exercises": []
+      },
+      "meals": {
+        "breakfast": "Oats + 5 Egg Whites + 1 tsp अलसी",
+        "lunch": "2 रोटी (बिना घी) + गाढ़ी दाल + सलाद",
+        "dinner": "बिना रोटी: 100g लो-फैट पनीर/चिकन + सब्जी"
+      },
+      "sleepRule": "4 PM बाद चाय बंद, 9:30 PM फोन बंद, 10:30 PM गहरी नींद।",
+      "isSundayCheckIn": false,
+      "isMilestone": false
+    },
+    {
+      "day": 53,
+      "date": "2027-01-30",
+      "weekday": "शनिवार",
+      "month": 2,
+      "kcalTarget": 1680,
+      "proteinTargetG": 105,
+      "workout": {
+        "title": "एक्टिव रिकवरी: 35 min तेज वॉक + लेग स्ट्रेचिंग",
+        "timerType": "STEADY",
+        "durationSec": 2100,
+        "warmupSec": 0,
+        "runSec": 0,
+        "walkSec": 0,
+        "roundsOrPlankSec": 0,
+        "exercises": []
+      },
+      "meals": {
+        "breakfast": "1 Scoop Protein + दलिया + बादाम",
+        "lunch": "2 रोटी (बिना घी) + सोया चंक्स + छाछ",
+        "dinner": "1 कटोरी मूंग दाल + 4 Egg Whites भुर्जी"
+      },
+      "sleepRule": "4 PM बाद चाय बंद, 9:30 PM फोन बंद, 10:30 PM गहरी नींद।",
+      "isSundayCheckIn": false,
+      "isMilestone": false
+    },
+    {
+      "day": 54,
+      "date": "2027-01-31",
+      "weekday": "रविवार",
+      "month": 2,
+      "kcalTarget": 1700,
+      "proteinTargetG": 100,
+      "workout": {
+        "title": "पूर्ण आराम (Rest) + साप्ताहिक वजन व कमर नाप चेक",
+        "timerType": "REST",
+        "durationSec": 0,
+        "warmupSec": 0,
+        "runSec": 0,
+        "walkSec": 0,
+        "roundsOrPlankSec": 0,
+        "exercises": []
+      },
+      "meals": {
+        "breakfast": "4 Egg Whites + 1 Whole Egg + 1 अमरूद/सेब",
+        "lunch": "रविवार क्लीन मील: 2 रोटी + राजमा/छोले + सलाद (घी शून्य)",
+        "dinner": "1 रोटी + गाढ़ी दाल + हरी सब्जी + 3.5L पानी पूरा"
+      },
+      "sleepRule": "9:30 PM फोन बंद, 10:30 PM नींद + साप्ताहिक वजन व कमर नाप नोट करें।",
+      "isSundayCheckIn": true,
+      "isMilestone": false
+    },
+    {
+      "day": 55,
+      "date": "2027-02-01",
+      "weekday": "सोमवार",
+      "month": 2,
+      "kcalTarget": 1680,
+      "proteinTargetG": 105,
+      "workout": {
+        "title": "35 min रनिंग + 5 min कूल डाउन वॉक",
+        "timerType": "STEADY",
+        "durationSec": 2400,
+        "warmupSec": 0,
+        "runSec": 0,
+        "walkSec": 0,
+        "roundsOrPlankSec": 0,
+        "exercises": []
+      },
+      "meals": {
+        "breakfast": "1 Scoop Protein + Oats + अखरोट",
+        "lunch": "2 रोटी (बिना घी) + दाल + दही",
+        "dinner": "बिना रोटी: सोया/पनीर भुर्जी + सूप/सलाद"
+      },
+      "sleepRule": "4 PM बाद चाय बंद, 9:30 PM फोन बंद, 10:30 PM गहरी नींद।",
+      "isSundayCheckIn": false,
+      "isMilestone": false
+    },
+    {
+      "day": 56,
+      "date": "2027-02-02",
+      "weekday": "मंगलवार",
+      "month": 2,
+      "kcalTarget": 1680,
+      "proteinTargetG": 105,
+      "workout": {
+        "title": "स्ट्रेंथ ट्रेनिंग: 4x12 Push-ups, 4x15 Squats, 3x45s Plank",
+        "timerType": "STRENGTH",
+        "durationSec": 1800,
+        "warmupSec": 0,
+        "runSec": 0,
+        "walkSec": 0,
+        "roundsOrPlankSec": 45,
+        "exercises": [
+          "Push-ups — 4 x 12",
+          "Squats — 4 x 15",
+          "Plank Hold — 3 x 45 sec"
+        ]
+      },
+      "meals": {
+        "breakfast": "5 Egg Whites + दलिया + 1 tsp अलसी",
+        "lunch": "2 रोटी (बिना घी) + चना दाल + सलाद",
+        "dinner": "1 कटोरी मूंग दाल खिचड़ी + 3 Egg Whites"
+      },
+      "sleepRule": "4 PM बाद चाय बंद, 9:30 PM फोन बंद, 10:30 PM गहरी नींद।",
+      "isSundayCheckIn": false,
+      "isMilestone": false
+    },
+    {
+      "day": 57,
+      "date": "2027-02-03",
+      "weekday": "बुधवार",
+      "month": 2,
+      "kcalTarget": 1680,
+      "proteinTargetG": 105,
+      "workout": {
+        "title": "इंटरवल रनिंग: 5 min वॉक + (1 min तेज दौड़ + 2 min वॉक) x 6 राउंड",
+        "timerType": "HIIT",
+        "durationSec": 1380,
+        "warmupSec": 300,
+        "runSec": 60,
+        "walkSec": 120,
+        "roundsOrPlankSec": 6,
+        "exercises": []
+      },
+      "meals": {
+        "breakfast": "1 Scoop Protein + 1 फल + बादाम",
+        "lunch": "2 रोटी (बिना घी) + मिक्स दाल + छाछ",
+        "dinner": "1 रोटी + अंडा भुर्जी/पनीर + सब्जी"
+      },
+      "sleepRule": "4 PM बाद चाय बंद, 9:30 PM फोन बंद, 10:30 PM गहरी नींद।",
+      "isSundayCheckIn": false,
+      "isMilestone": false
+    },
+    {
+      "day": 58,
+      "date": "2027-02-04",
+      "weekday": "गुरुवार",
+      "month": 2,
+      "kcalTarget": 1680,
+      "proteinTargetG": 105,
+      "workout": {
+        "title": "अपर बॉडी व कोर: Incline/Normal Push-ups, Crunches, Superman Hold",
+        "timerType": "STRENGTH",
+        "durationSec": 1500,
+        "warmupSec": 0,
+        "runSec": 0,
+        "walkSec": 0,
+        "roundsOrPlankSec": 45,
+        "exercises": [
+          "Incline / Normal Push-ups — 4 x 12",
+          "Crunches — 3 x 20",
+          "Superman Hold — 3 x 45 sec"
+        ]
+      },
+      "meals": {
+        "breakfast": "5 Egg Whites + Oats + 1 tsp अलसी",
+        "lunch": "2 रोटी (बिना घी) + राजमा/सोया + सलाद",
+        "dinner": "1 कटोरी दाल + पनीर/अंडा + हरी सब्जी"
+      },
+      "sleepRule": "4 PM बाद चाय बंद, 9:30 PM फोन बंद, 10:30 PM गहरी नींद।",
+      "isSundayCheckIn": false,
+      "isMilestone": false
+    },
+    {
+      "day": 59,
+      "date": "2027-02-05",
+      "weekday": "शुक्रवार",
+      "month": 2,
+      "kcalTarget": 1680,
+      "proteinTargetG": 105,
+      "workout": {
+        "title": "40 min लगातार धीमी-मध्यम रनिंग",
+        "timerType": "STEADY",
+        "durationSec": 2400,
+        "warmupSec": 0,
+        "runSec": 0,
+        "walkSec": 0,
+        "roundsOrPlankSec": 0,
+        "exercises": []
+      },
+      "meals": {
+        "breakfast": "Oats + 5 Egg Whites + 1 tsp अलसी",
+        "lunch": "2 रोटी (बिना घी) + गाढ़ी दाल + सलाद",
+        "dinner": "बिना रोटी: 100g लो-फैट पनीर/चिकन + सब्जी"
+      },
+      "sleepRule": "4 PM बाद चाय बंद, 9:30 PM फोन बंद, 10:30 PM गहरी नींद।",
+      "isSundayCheckIn": false,
+      "isMilestone": false
+    },
+    {
+      "day": 60,
+      "date": "2027-02-06",
+      "weekday": "शनिवार",
+      "month": 2,
+      "kcalTarget": 1680,
+      "proteinTargetG": 105,
+      "workout": {
+        "title": "एक्टिव रिकवरी: 35 min तेज वॉक + लेग स्ट्रेचिंग",
+        "timerType": "STEADY",
+        "durationSec": 2100,
+        "warmupSec": 0,
+        "runSec": 0,
+        "walkSec": 0,
+        "roundsOrPlankSec": 0,
+        "exercises": []
+      },
+      "meals": {
+        "breakfast": "1 Scoop Protein + दलिया + बादाम",
+        "lunch": "2 रोटी (बिना घी) + सोया चंक्स + छाछ",
+        "dinner": "1 कटोरी मूंग दाल + 4 Egg Whites भुर्जी"
+      },
+      "sleepRule": "4 PM बाद चाय बंद, 9:30 PM फोन बंद, 10:30 PM गहरी नींद।",
+      "isSundayCheckIn": false,
+      "isMilestone": true
+    },
+    {
+      "day": 61,
+      "date": "2027-02-07",
+      "weekday": "रविवार",
+      "month": 3,
+      "kcalTarget": 1680,
+      "proteinTargetG": 105,
+      "workout": {
+        "title": "पूर्ण आराम (Rest) + प्रगति समीक्षा (वजन व कमर नाप)",
+        "timerType": "REST",
+        "durationSec": 0,
+        "warmupSec": 0,
+        "runSec": 0,
+        "walkSec": 0,
+        "roundsOrPlankSec": 0,
+        "exercises": []
+      },
+      "meals": {
+        "breakfast": "Oats + 5 Egg Whites + 1 tsp अलसी",
+        "lunch": "रविवार क्लीन रिकवरी: 2 मल्टीग्रेन रोटी + दाल + हाई-फाइबर सलाद",
+        "dinner": "लो-कार्ब: 5 Egg Whites + हरी सब्जी + लिपिड कंट्रोल फोकस"
+      },
+      "sleepRule": "9:30 PM फोन बंद, 10:30 PM नींद + साप्ताहिक वजन व कमर नाप नोट करें।",
+      "isSundayCheckIn": true,
+      "isMilestone": false
+    },
+    {
+      "day": 62,
+      "date": "2027-02-08",
+      "weekday": "सोमवार",
+      "month": 3,
+      "kcalTarget": 1650,
+      "proteinTargetG": 110,
+      "workout": {
+        "title": "40 min स्टेडी रनिंग (अच्छी गति से)",
+        "timerType": "STEADY",
+        "durationSec": 2400,
+        "warmupSec": 0,
+        "runSec": 0,
+        "walkSec": 0,
+        "roundsOrPlankSec": 0,
+        "exercises": []
+      },
+      "meals": {
+        "breakfast": "1 Scoop Protein + बादाम/अखरोट + 1 सेब",
+        "lunch": "2 मल्टीग्रेन रोटी + सोया चंक्स + छाछ",
+        "dinner": "100g लो-फैट पनीर/चिकन + सलाद"
+      },
+      "sleepRule": "4 PM बाद चाय बंद, 9:30 PM फोन बंद, 10:30 PM गहरी नींद।",
+      "isSundayCheckIn": false,
+      "isMilestone": false
+    },
+    {
+      "day": 63,
+      "date": "2027-02-09",
+      "weekday": "मंगलवार",
+      "month": 3,
+      "kcalTarget": 1650,
+      "proteinTargetG": 110,
+      "workout": {
+        "title": "हाई-इंटेंसिटी स्ट्रेंथ: 4x15 Push-ups, 4x20 Squats, 3x60s Plank",
+        "timerType": "STRENGTH",
+        "durationSec": 1800,
+        "warmupSec": 0,
+        "runSec": 0,
+        "walkSec": 0,
+        "roundsOrPlankSec": 60,
+        "exercises": [
+          "Push-ups — 4 x 15",
+          "Squats — 4 x 20",
+          "Plank Hold — 3 x 60 sec"
+        ]
+      },
+      "meals": {
+        "breakfast": "4 Egg Whites + 1 Whole Egg + दलिया + अलसी",
+        "lunch": "2 मल्टीग्रेन रोटी + राजमा/चना + सलाद",
+        "dinner": "1 कटोरी गाढ़ी दाल + हरी सब्जी"
+      },
+      "sleepRule": "4 PM बाद चाय बंद, 9:30 PM फोन बंद, 10:30 PM गहरी नींद।",
+      "isSundayCheckIn": false,
+      "isMilestone": false
+    },
+    {
+      "day": 64,
+      "date": "2027-02-10",
+      "weekday": "बुधवार",
+      "month": 3,
+      "kcalTarget": 1650,
+      "proteinTargetG": 110,
+      "workout": {
+        "title": "इंटरवल रनिंग: (2 min तेज दौड़ + 1.5 min वॉक) x 6 राउंड",
+        "timerType": "HIIT",
+        "durationSec": 1560,
+        "warmupSec": 300,
+        "runSec": 120,
+        "walkSec": 90,
+        "roundsOrPlankSec": 6,
+        "exercises": []
+      },
+      "meals": {
+        "breakfast": "1 Scoop Protein + Oats + 1 tsp अलसी",
+        "lunch": "2 मल्टीग्रेन रोटी + दाल + पनीर",
+        "dinner": "लो-कार्ब: अंडा भुर्जी + उबली सब्जियां"
+      },
+      "sleepRule": "4 PM बाद चाय बंद, 9:30 PM फोन बंद, 10:30 PM गहरी नींद।",
+      "isSundayCheckIn": false,
+      "isMilestone": false
+    },
+    {
+      "day": 65,
+      "date": "2027-02-11",
+      "weekday": "गुरुवार",
+      "month": 3,
+      "kcalTarget": 1650,
+      "proteinTargetG": 110,
+      "workout": {
+        "title": "फुल बॉडी टोनिंग: Burpees (हल्के), Lunges, Push-ups, Plank",
+        "timerType": "STRENGTH",
+        "durationSec": 1800,
+        "warmupSec": 0,
+        "runSec": 0,
+        "walkSec": 0,
+        "roundsOrPlankSec": 60,
+        "exercises": [
+          "Light Burpees — 3 x 10",
+          "Lunges — 3 x 15 each leg",
+          "Push-ups — 4 x 12",
+          "Plank Hold — 3 x 60 sec"
+        ]
+      },
+      "meals": {
+        "breakfast": "5 Egg Whites + 1 फल + बादाम",
+        "lunch": "2 मल्टीग्रेन रोटी + चना दाल + दही",
+        "dinner": "1 कटोरी मूंग दाल खिचड़ी + 3 Egg Whites"
+      },
+      "sleepRule": "4 PM बाद चाय बंद, 9:30 PM फोन बंद, 10:30 PM गहरी नींद।",
+      "isSundayCheckIn": false,
+      "isMilestone": false
+    },
+    {
+      "day": 66,
+      "date": "2027-02-12",
+      "weekday": "शुक्रवार",
+      "month": 3,
+      "kcalTarget": 1650,
+      "proteinTargetG": 110,
+      "workout": {
+        "title": "45 min एंड्योरेंस रनिंग (लगातार दौड़)",
+        "timerType": "STEADY",
+        "durationSec": 2700,
+        "warmupSec": 0,
+        "runSec": 0,
+        "walkSec": 0,
+        "roundsOrPlankSec": 0,
+        "exercises": []
+      },
+      "meals": {
+        "breakfast": "1 Scoop Protein + दलिया + अखरोट",
+        "lunch": "2 मल्टीग्रेन रोटी + सोया/दाल + सलाद",
+        "dinner": "1 रोटी + पनीर/अंडा + हरी सब्जी"
+      },
+      "sleepRule": "4 PM बाद चाय बंद, 9:30 PM फोन बंद, 10:30 PM गहरी नींद।",
+      "isSundayCheckIn": false,
+      "isMilestone": false
+    },
+    {
+      "day": 67,
+      "date": "2027-02-13",
+      "weekday": "शनिवार",
+      "month": 3,
+      "kcalTarget": 1650,
+      "proteinTargetG": 110,
+      "workout": {
+        "title": "एक्टिव रिकवरी: 30 min हल्की वॉक + योग/स्ट्रेचिंग",
+        "timerType": "STEADY",
+        "durationSec": 1800,
+        "warmupSec": 0,
+        "runSec": 0,
+        "walkSec": 0,
+        "roundsOrPlankSec": 0,
+        "exercises": []
+      },
+      "meals": {
+        "breakfast": "Oats + 5 Egg Whites + 1 tsp अलसी",
+        "lunch": "2 मल्टीग्रेन रोटी + मिक्स दाल + सलाद",
+        "dinner": "लो-कार्ब: 5 Egg Whites + हरी सब्जी"
+      },
+      "sleepRule": "4 PM बाद चाय बंद, 9:30 PM फोन बंद, 10:30 PM गहरी नींद।",
+      "isSundayCheckIn": false,
+      "isMilestone": false
+    },
+    {
+      "day": 68,
+      "date": "2027-02-14",
+      "weekday": "रविवार",
+      "month": 3,
+      "kcalTarget": 1680,
+      "proteinTargetG": 105,
+      "workout": {
+        "title": "पूर्ण आराम (Rest) + प्रगति समीक्षा (वजन व कमर नाप)",
+        "timerType": "REST",
+        "durationSec": 0,
+        "warmupSec": 0,
+        "runSec": 0,
+        "walkSec": 0,
+        "roundsOrPlankSec": 0,
+        "exercises": []
+      },
+      "meals": {
+        "breakfast": "Oats + 5 Egg Whites + 1 tsp अलसी",
+        "lunch": "रविवार क्लीन रिकवरी: 2 मल्टीग्रेन रोटी + दाल + हाई-फाइबर सलाद",
+        "dinner": "लो-कार्ब: 5 Egg Whites + हरी सब्जी + लिपिड कंट्रोल फोकस"
+      },
+      "sleepRule": "9:30 PM फोन बंद, 10:30 PM नींद + साप्ताहिक वजन व कमर नाप नोट करें।",
+      "isSundayCheckIn": true,
+      "isMilestone": false
+    },
+    {
+      "day": 69,
+      "date": "2027-02-15",
+      "weekday": "सोमवार",
+      "month": 3,
+      "kcalTarget": 1650,
+      "proteinTargetG": 110,
+      "workout": {
+        "title": "40 min स्टेडी रनिंग (अच्छी गति से)",
+        "timerType": "STEADY",
+        "durationSec": 2400,
+        "warmupSec": 0,
+        "runSec": 0,
+        "walkSec": 0,
+        "roundsOrPlankSec": 0,
+        "exercises": []
+      },
+      "meals": {
+        "breakfast": "1 Scoop Protein + बादाम/अखरोट + 1 सेब",
+        "lunch": "2 मल्टीग्रेन रोटी + सोया चंक्स + छाछ",
+        "dinner": "100g लो-फैट पनीर/चिकन + सलाद"
+      },
+      "sleepRule": "4 PM बाद चाय बंद, 9:30 PM फोन बंद, 10:30 PM गहरी नींद।",
+      "isSundayCheckIn": false,
+      "isMilestone": false
+    },
+    {
+      "day": 70,
+      "date": "2027-02-16",
+      "weekday": "मंगलवार",
+      "month": 3,
+      "kcalTarget": 1650,
+      "proteinTargetG": 110,
+      "workout": {
+        "title": "हाई-इंटेंसिटी स्ट्रेंथ: 4x15 Push-ups, 4x20 Squats, 3x60s Plank",
+        "timerType": "STRENGTH",
+        "durationSec": 1800,
+        "warmupSec": 0,
+        "runSec": 0,
+        "walkSec": 0,
+        "roundsOrPlankSec": 60,
+        "exercises": [
+          "Push-ups — 4 x 15",
+          "Squats — 4 x 20",
+          "Plank Hold — 3 x 60 sec"
+        ]
+      },
+      "meals": {
+        "breakfast": "4 Egg Whites + 1 Whole Egg + दलिया + अलसी",
+        "lunch": "2 मल्टीग्रेन रोटी + राजमा/चना + सलाद",
+        "dinner": "1 कटोरी गाढ़ी दाल + हरी सब्जी"
+      },
+      "sleepRule": "4 PM बाद चाय बंद, 9:30 PM फोन बंद, 10:30 PM गहरी नींद।",
+      "isSundayCheckIn": false,
+      "isMilestone": false
+    },
+    {
+      "day": 71,
+      "date": "2027-02-17",
+      "weekday": "बुधवार",
+      "month": 3,
+      "kcalTarget": 1650,
+      "proteinTargetG": 110,
+      "workout": {
+        "title": "इंटरवल रनिंग: (2 min तेज दौड़ + 1.5 min वॉक) x 6 राउंड",
+        "timerType": "HIIT",
+        "durationSec": 1560,
+        "warmupSec": 300,
+        "runSec": 120,
+        "walkSec": 90,
+        "roundsOrPlankSec": 6,
+        "exercises": []
+      },
+      "meals": {
+        "breakfast": "1 Scoop Protein + Oats + 1 tsp अलसी",
+        "lunch": "2 मल्टीग्रेन रोटी + दाल + पनीर",
+        "dinner": "लो-कार्ब: अंडा भुर्जी + उबली सब्जियां"
+      },
+      "sleepRule": "4 PM बाद चाय बंद, 9:30 PM फोन बंद, 10:30 PM गहरी नींद।",
+      "isSundayCheckIn": false,
+      "isMilestone": false
+    },
+    {
+      "day": 72,
+      "date": "2027-02-18",
+      "weekday": "गुरुवार",
+      "month": 3,
+      "kcalTarget": 1650,
+      "proteinTargetG": 110,
+      "workout": {
+        "title": "फुल बॉडी टोनिंग: Burpees (हल्के), Lunges, Push-ups, Plank",
+        "timerType": "STRENGTH",
+        "durationSec": 1800,
+        "warmupSec": 0,
+        "runSec": 0,
+        "walkSec": 0,
+        "roundsOrPlankSec": 60,
+        "exercises": [
+          "Light Burpees — 3 x 10",
+          "Lunges — 3 x 15 each leg",
+          "Push-ups — 4 x 12",
+          "Plank Hold — 3 x 60 sec"
+        ]
+      },
+      "meals": {
+        "breakfast": "5 Egg Whites + 1 फल + बादाम",
+        "lunch": "2 मल्टीग्रेन रोटी + चना दाल + दही",
+        "dinner": "1 कटोरी मूंग दाल खिचड़ी + 3 Egg Whites"
+      },
+      "sleepRule": "4 PM बाद चाय बंद, 9:30 PM फोन बंद, 10:30 PM गहरी नींद।",
+      "isSundayCheckIn": false,
+      "isMilestone": false
+    },
+    {
+      "day": 73,
+      "date": "2027-02-19",
+      "weekday": "शुक्रवार",
+      "month": 3,
+      "kcalTarget": 1650,
+      "proteinTargetG": 110,
+      "workout": {
+        "title": "45 min एंड्योरेंस रनिंग (लगातार दौड़)",
+        "timerType": "STEADY",
+        "durationSec": 2700,
+        "warmupSec": 0,
+        "runSec": 0,
+        "walkSec": 0,
+        "roundsOrPlankSec": 0,
+        "exercises": []
+      },
+      "meals": {
+        "breakfast": "1 Scoop Protein + दलिया + अखरोट",
+        "lunch": "2 मल्टीग्रेन रोटी + सोया/दाल + सलाद",
+        "dinner": "1 रोटी + पनीर/अंडा + हरी सब्जी"
+      },
+      "sleepRule": "4 PM बाद चाय बंद, 9:30 PM फोन बंद, 10:30 PM गहरी नींद।",
+      "isSundayCheckIn": false,
+      "isMilestone": false
+    },
+    {
+      "day": 74,
+      "date": "2027-02-20",
+      "weekday": "शनिवार",
+      "month": 3,
+      "kcalTarget": 1650,
+      "proteinTargetG": 110,
+      "workout": {
+        "title": "एक्टिव रिकवरी: 30 min हल्की वॉक + योग/स्ट्रेचिंग",
+        "timerType": "STEADY",
+        "durationSec": 1800,
+        "warmupSec": 0,
+        "runSec": 0,
+        "walkSec": 0,
+        "roundsOrPlankSec": 0,
+        "exercises": []
+      },
+      "meals": {
+        "breakfast": "Oats + 5 Egg Whites + 1 tsp अलसी",
+        "lunch": "2 मल्टीग्रेन रोटी + मिक्स दाल + सलाद",
+        "dinner": "लो-कार्ब: 5 Egg Whites + हरी सब्जी"
+      },
+      "sleepRule": "4 PM बाद चाय बंद, 9:30 PM फोन बंद, 10:30 PM गहरी नींद।",
+      "isSundayCheckIn": false,
+      "isMilestone": false
+    },
+    {
+      "day": 75,
+      "date": "2027-02-21",
+      "weekday": "रविवार",
+      "month": 3,
+      "kcalTarget": 1680,
+      "proteinTargetG": 105,
+      "workout": {
+        "title": "पूर्ण आराम (Rest) + प्रगति समीक्षा (वजन व कमर नाप)",
+        "timerType": "REST",
+        "durationSec": 0,
+        "warmupSec": 0,
+        "runSec": 0,
+        "walkSec": 0,
+        "roundsOrPlankSec": 0,
+        "exercises": []
+      },
+      "meals": {
+        "breakfast": "Oats + 5 Egg Whites + 1 tsp अलसी",
+        "lunch": "रविवार क्लीन रिकवरी: 2 मल्टीग्रेन रोटी + दाल + हाई-फाइबर सलाद",
+        "dinner": "लो-कार्ब: 5 Egg Whites + हरी सब्जी + लिपिड कंट्रोल फोकस"
+      },
+      "sleepRule": "9:30 PM फोन बंद, 10:30 PM नींद + साप्ताहिक वजन व कमर नाप नोट करें।",
+      "isSundayCheckIn": true,
+      "isMilestone": false
+    },
+    {
+      "day": 76,
+      "date": "2027-02-22",
+      "weekday": "सोमवार",
+      "month": 3,
+      "kcalTarget": 1650,
+      "proteinTargetG": 110,
+      "workout": {
+        "title": "40 min स्टेडी रनिंग (अच्छी गति से)",
+        "timerType": "STEADY",
+        "durationSec": 2400,
+        "warmupSec": 0,
+        "runSec": 0,
+        "walkSec": 0,
+        "roundsOrPlankSec": 0,
+        "exercises": []
+      },
+      "meals": {
+        "breakfast": "1 Scoop Protein + बादाम/अखरोट + 1 सेब",
+        "lunch": "2 मल्टीग्रेन रोटी + सोया चंक्स + छाछ",
+        "dinner": "100g लो-फैट पनीर/चिकन + सलाद"
+      },
+      "sleepRule": "4 PM बाद चाय बंद, 9:30 PM फोन बंद, 10:30 PM गहरी नींद।",
+      "isSundayCheckIn": false,
+      "isMilestone": false
+    },
+    {
+      "day": 77,
+      "date": "2027-02-23",
+      "weekday": "मंगलवार",
+      "month": 3,
+      "kcalTarget": 1650,
+      "proteinTargetG": 110,
+      "workout": {
+        "title": "हाई-इंटेंसिटी स्ट्रेंथ: 4x15 Push-ups, 4x20 Squats, 3x60s Plank",
+        "timerType": "STRENGTH",
+        "durationSec": 1800,
+        "warmupSec": 0,
+        "runSec": 0,
+        "walkSec": 0,
+        "roundsOrPlankSec": 60,
+        "exercises": [
+          "Push-ups — 4 x 15",
+          "Squats — 4 x 20",
+          "Plank Hold — 3 x 60 sec"
+        ]
+      },
+      "meals": {
+        "breakfast": "4 Egg Whites + 1 Whole Egg + दलिया + अलसी",
+        "lunch": "2 मल्टीग्रेन रोटी + राजमा/चना + सलाद",
+        "dinner": "1 कटोरी गाढ़ी दाल + हरी सब्जी"
+      },
+      "sleepRule": "4 PM बाद चाय बंद, 9:30 PM फोन बंद, 10:30 PM गहरी नींद।",
+      "isSundayCheckIn": false,
+      "isMilestone": false
+    },
+    {
+      "day": 78,
+      "date": "2027-02-24",
+      "weekday": "बुधवार",
+      "month": 3,
+      "kcalTarget": 1650,
+      "proteinTargetG": 110,
+      "workout": {
+        "title": "इंटरवल रनिंग: (2 min तेज दौड़ + 1.5 min वॉक) x 6 राउंड",
+        "timerType": "HIIT",
+        "durationSec": 1560,
+        "warmupSec": 300,
+        "runSec": 120,
+        "walkSec": 90,
+        "roundsOrPlankSec": 6,
+        "exercises": []
+      },
+      "meals": {
+        "breakfast": "1 Scoop Protein + Oats + 1 tsp अलसी",
+        "lunch": "2 मल्टीग्रेन रोटी + दाल + पनीर",
+        "dinner": "लो-कार्ब: अंडा भुर्जी + उबली सब्जियां"
+      },
+      "sleepRule": "4 PM बाद चाय बंद, 9:30 PM फोन बंद, 10:30 PM गहरी नींद।",
+      "isSundayCheckIn": false,
+      "isMilestone": false
+    },
+    {
+      "day": 79,
+      "date": "2027-02-25",
+      "weekday": "गुरुवार",
+      "month": 3,
+      "kcalTarget": 1650,
+      "proteinTargetG": 110,
+      "workout": {
+        "title": "फुल बॉडी टोनिंग: Burpees (हल्के), Lunges, Push-ups, Plank",
+        "timerType": "STRENGTH",
+        "durationSec": 1800,
+        "warmupSec": 0,
+        "runSec": 0,
+        "walkSec": 0,
+        "roundsOrPlankSec": 60,
+        "exercises": [
+          "Light Burpees — 3 x 10",
+          "Lunges — 3 x 15 each leg",
+          "Push-ups — 4 x 12",
+          "Plank Hold — 3 x 60 sec"
+        ]
+      },
+      "meals": {
+        "breakfast": "5 Egg Whites + 1 फल + बादाम",
+        "lunch": "2 मल्टीग्रेन रोटी + चना दाल + दही",
+        "dinner": "1 कटोरी मूंग दाल खिचड़ी + 3 Egg Whites"
+      },
+      "sleepRule": "4 PM बाद चाय बंद, 9:30 PM फोन बंद, 10:30 PM गहरी नींद।",
+      "isSundayCheckIn": false,
+      "isMilestone": false
+    },
+    {
+      "day": 80,
+      "date": "2027-02-26",
+      "weekday": "शुक्रवार",
+      "month": 3,
+      "kcalTarget": 1650,
+      "proteinTargetG": 110,
+      "workout": {
+        "title": "45 min एंड्योरेंस रनिंग (लगातार दौड़)",
+        "timerType": "STEADY",
+        "durationSec": 2700,
+        "warmupSec": 0,
+        "runSec": 0,
+        "walkSec": 0,
+        "roundsOrPlankSec": 0,
+        "exercises": []
+      },
+      "meals": {
+        "breakfast": "1 Scoop Protein + दलिया + अखरोट",
+        "lunch": "2 मल्टीग्रेन रोटी + सोया/दाल + सलाद",
+        "dinner": "1 रोटी + पनीर/अंडा + हरी सब्जी"
+      },
+      "sleepRule": "4 PM बाद चाय बंद, 9:30 PM फोन बंद, 10:30 PM गहरी नींद।",
+      "isSundayCheckIn": false,
+      "isMilestone": false
+    },
+    {
+      "day": 81,
+      "date": "2027-02-27",
+      "weekday": "शनिवार",
+      "month": 3,
+      "kcalTarget": 1650,
+      "proteinTargetG": 110,
+      "workout": {
+        "title": "एक्टिव रिकवरी: 30 min हल्की वॉक + योग/स्ट्रेचिंग",
+        "timerType": "STEADY",
+        "durationSec": 1800,
+        "warmupSec": 0,
+        "runSec": 0,
+        "walkSec": 0,
+        "roundsOrPlankSec": 0,
+        "exercises": []
+      },
+      "meals": {
+        "breakfast": "Oats + 5 Egg Whites + 1 tsp अलसी",
+        "lunch": "2 मल्टीग्रेन रोटी + मिक्स दाल + सलाद",
+        "dinner": "लो-कार्ब: 5 Egg Whites + हरी सब्जी"
+      },
+      "sleepRule": "4 PM बाद चाय बंद, 9:30 PM फोन बंद, 10:30 PM गहरी नींद।",
+      "isSundayCheckIn": false,
+      "isMilestone": false
+    },
+    {
+      "day": 82,
+      "date": "2027-02-28",
+      "weekday": "रविवार",
+      "month": 3,
+      "kcalTarget": 1680,
+      "proteinTargetG": 105,
+      "workout": {
+        "title": "पूर्ण आराम (Rest) + प्रगति समीक्षा (वजन व कमर नाप)",
+        "timerType": "REST",
+        "durationSec": 0,
+        "warmupSec": 0,
+        "runSec": 0,
+        "walkSec": 0,
+        "roundsOrPlankSec": 0,
+        "exercises": []
+      },
+      "meals": {
+        "breakfast": "Oats + 5 Egg Whites + 1 tsp अलसी",
+        "lunch": "रविवार क्लीन रिकवरी: 2 मल्टीग्रेन रोटी + दाल + हाई-फाइबर सलाद",
+        "dinner": "लो-कार्ब: 5 Egg Whites + हरी सब्जी + लिपिड कंट्रोल फोकस"
+      },
+      "sleepRule": "9:30 PM फोन बंद, 10:30 PM नींद + साप्ताहिक वजन व कमर नाप नोट करें।",
+      "isSundayCheckIn": true,
+      "isMilestone": false
+    },
+    {
+      "day": 83,
+      "date": "2027-03-01",
+      "weekday": "सोमवार",
+      "month": 3,
+      "kcalTarget": 1650,
+      "proteinTargetG": 110,
+      "workout": {
+        "title": "40 min स्टेडी रनिंग (अच्छी गति से)",
+        "timerType": "STEADY",
+        "durationSec": 2400,
+        "warmupSec": 0,
+        "runSec": 0,
+        "walkSec": 0,
+        "roundsOrPlankSec": 0,
+        "exercises": []
+      },
+      "meals": {
+        "breakfast": "1 Scoop Protein + बादाम/अखरोट + 1 सेब",
+        "lunch": "2 मल्टीग्रेन रोटी + सोया चंक्स + छाछ",
+        "dinner": "100g लो-फैट पनीर/चिकन + सलाद"
+      },
+      "sleepRule": "4 PM बाद चाय बंद, 9:30 PM फोन बंद, 10:30 PM गहरी नींद।",
+      "isSundayCheckIn": false,
+      "isMilestone": false
+    },
+    {
+      "day": 84,
+      "date": "2027-03-02",
+      "weekday": "मंगलवार",
+      "month": 3,
+      "kcalTarget": 1650,
+      "proteinTargetG": 110,
+      "workout": {
+        "title": "हाई-इंटेंसिटी स्ट्रेंथ: 4x15 Push-ups, 4x20 Squats, 3x60s Plank",
+        "timerType": "STRENGTH",
+        "durationSec": 1800,
+        "warmupSec": 0,
+        "runSec": 0,
+        "walkSec": 0,
+        "roundsOrPlankSec": 60,
+        "exercises": [
+          "Push-ups — 4 x 15",
+          "Squats — 4 x 20",
+          "Plank Hold — 3 x 60 sec"
+        ]
+      },
+      "meals": {
+        "breakfast": "4 Egg Whites + 1 Whole Egg + दलिया + अलसी",
+        "lunch": "2 मल्टीग्रेन रोटी + राजमा/चना + सलाद",
+        "dinner": "1 कटोरी गाढ़ी दाल + हरी सब्जी"
+      },
+      "sleepRule": "4 PM बाद चाय बंद, 9:30 PM फोन बंद, 10:30 PM गहरी नींद।",
+      "isSundayCheckIn": false,
+      "isMilestone": false
+    },
+    {
+      "day": 85,
+      "date": "2027-03-03",
+      "weekday": "बुधवार",
+      "month": 3,
+      "kcalTarget": 1650,
+      "proteinTargetG": 110,
+      "workout": {
+        "title": "इंटरवल रनिंग: (2 min तेज दौड़ + 1.5 min वॉक) x 6 राउंड",
+        "timerType": "HIIT",
+        "durationSec": 1560,
+        "warmupSec": 300,
+        "runSec": 120,
+        "walkSec": 90,
+        "roundsOrPlankSec": 6,
+        "exercises": []
+      },
+      "meals": {
+        "breakfast": "1 Scoop Protein + Oats + 1 tsp अलसी",
+        "lunch": "2 मल्टीग्रेन रोटी + दाल + पनीर",
+        "dinner": "लो-कार्ब: अंडा भुर्जी + उबली सब्जियां"
+      },
+      "sleepRule": "4 PM बाद चाय बंद, 9:30 PM फोन बंद, 10:30 PM गहरी नींद।",
+      "isSundayCheckIn": false,
+      "isMilestone": false
+    },
+    {
+      "day": 86,
+      "date": "2027-03-04",
+      "weekday": "गुरुवार",
+      "month": 3,
+      "kcalTarget": 1650,
+      "proteinTargetG": 110,
+      "workout": {
+        "title": "फुल बॉडी टोनिंग: Burpees (हल्के), Lunges, Push-ups, Plank",
+        "timerType": "STRENGTH",
+        "durationSec": 1800,
+        "warmupSec": 0,
+        "runSec": 0,
+        "walkSec": 0,
+        "roundsOrPlankSec": 60,
+        "exercises": [
+          "Light Burpees — 3 x 10",
+          "Lunges — 3 x 15 each leg",
+          "Push-ups — 4 x 12",
+          "Plank Hold — 3 x 60 sec"
+        ]
+      },
+      "meals": {
+        "breakfast": "5 Egg Whites + 1 फल + बादाम",
+        "lunch": "2 मल्टीग्रेन रोटी + चना दाल + दही",
+        "dinner": "1 कटोरी मूंग दाल खिचड़ी + 3 Egg Whites"
+      },
+      "sleepRule": "4 PM बाद चाय बंद, 9:30 PM फोन बंद, 10:30 PM गहरी नींद।",
+      "isSundayCheckIn": false,
+      "isMilestone": false
+    },
+    {
+      "day": 87,
+      "date": "2027-03-05",
+      "weekday": "शुक्रवार",
+      "month": 3,
+      "kcalTarget": 1650,
+      "proteinTargetG": 110,
+      "workout": {
+        "title": "45 min एंड्योरेंस रनिंग (लगातार दौड़)",
+        "timerType": "STEADY",
+        "durationSec": 2700,
+        "warmupSec": 0,
+        "runSec": 0,
+        "walkSec": 0,
+        "roundsOrPlankSec": 0,
+        "exercises": []
+      },
+      "meals": {
+        "breakfast": "1 Scoop Protein + दलिया + अखरोट",
+        "lunch": "2 मल्टीग्रेन रोटी + सोया/दाल + सलाद",
+        "dinner": "1 रोटी + पनीर/अंडा + हरी सब्जी"
+      },
+      "sleepRule": "4 PM बाद चाय बंद, 9:30 PM फोन बंद, 10:30 PM गहरी नींद।",
+      "isSundayCheckIn": false,
+      "isMilestone": false
+    },
+    {
+      "day": 88,
+      "date": "2027-03-06",
+      "weekday": "शनिवार",
+      "month": 3,
+      "kcalTarget": 1650,
+      "proteinTargetG": 110,
+      "workout": {
+        "title": "एक्टिव रिकवरी: 30 min हल्की वॉक + योग/स्ट्रेचिंग",
+        "timerType": "STEADY",
+        "durationSec": 1800,
+        "warmupSec": 0,
+        "runSec": 0,
+        "walkSec": 0,
+        "roundsOrPlankSec": 0,
+        "exercises": []
+      },
+      "meals": {
+        "breakfast": "Oats + 5 Egg Whites + 1 tsp अलसी",
+        "lunch": "2 मल्टीग्रेन रोटी + मिक्स दाल + सलाद",
+        "dinner": "लो-कार्ब: 5 Egg Whites + हरी सब्जी"
+      },
+      "sleepRule": "4 PM बाद चाय बंद, 9:30 PM फोन बंद, 10:30 PM गहरी नींद।",
+      "isSundayCheckIn": false,
+      "isMilestone": false
+    },
+    {
+      "day": 89,
+      "date": "2027-03-07",
+      "weekday": "रविवार",
+      "month": 3,
+      "kcalTarget": 1680,
+      "proteinTargetG": 105,
+      "workout": {
+        "title": "पूर्ण आराम (Rest) + प्रगति समीक्षा (वजन व कमर नाप)",
+        "timerType": "REST",
+        "durationSec": 0,
+        "warmupSec": 0,
+        "runSec": 0,
+        "walkSec": 0,
+        "roundsOrPlankSec": 0,
+        "exercises": []
+      },
+      "meals": {
+        "breakfast": "Oats + 5 Egg Whites + 1 tsp अलसी",
+        "lunch": "रविवार क्लीन रिकवरी: 2 मल्टीग्रेन रोटी + दाल + हाई-फाइबर सलाद",
+        "dinner": "लो-कार्ब: 5 Egg Whites + हरी सब्जी + लिपिड कंट्रोल फोकस"
+      },
+      "sleepRule": "9:30 PM फोन बंद, 10:30 PM नींद + साप्ताहिक वजन व कमर नाप नोट करें।",
+      "isSundayCheckIn": true,
+      "isMilestone": false
+    },
+    {
+      "day": 90,
+      "date": "2027-03-08",
+      "weekday": "सोमवार",
+      "month": 3,
+      "kcalTarget": 1650,
+      "proteinTargetG": 110,
+      "workout": {
+        "title": "40 min स्टेडी रनिंग (अच्छी गति से)",
+        "timerType": "STEADY",
+        "durationSec": 2400,
+        "warmupSec": 0,
+        "runSec": 0,
+        "walkSec": 0,
+        "roundsOrPlankSec": 0,
+        "exercises": []
+      },
+      "meals": {
+        "breakfast": "1 Scoop Protein + बादाम/अखरोट + 1 सेब",
+        "lunch": "2 मल्टीग्रेन रोटी + सोया चंक्स + छाछ",
+        "dinner": "100g लो-फैट पनीर/चिकन + सलाद"
+      },
+      "sleepRule": "10:30 PM सोएं + कल सुबह Lipid Profile टेस्ट कराएं!",
+      "isSundayCheckIn": false,
+      "isMilestone": true
+    }
+  ]
+}
