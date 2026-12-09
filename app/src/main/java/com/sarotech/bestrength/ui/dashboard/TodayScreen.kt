@@ -164,6 +164,7 @@ fun TodayScreen(
                 }
             }
 
+
             // 2:00 AM Anti-Scroll Night Guard Banner (Ultra-Dim Red)
             if (isNightGuardWindow) {
                 item {
@@ -395,4 +396,4 @@ fun TodayScreen(
                         ) {
                             Text("5 LDL & SLEEP GUARDRAILS", color = OliveGreen, fontSize = 11.sp, fontWeight = FontWeight.Bold)
                             Text(
-            
+           
